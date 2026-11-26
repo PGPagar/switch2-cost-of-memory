@@ -145,17 +145,19 @@ input[type=file]{font:400 20px var(--sans)}
 #stage[data-theme=night]{--ink:#FFFFFF;--ink-2:#C9CCE0;--ink-3:#9EA3C0;--line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.34)}
 #field{height:0}
 
-/* legibility pass for the projector */
-.lab{font-size:26px;gap:18px}.lab::before{height:44px}
-.mono{font-size:24px}
-.src{font-size:22px}
+/* minimum text size: 16pt on a 13.33in slide = 32px on the 1920px stage */
+.lab{font-size:32px;gap:18px;letter-spacing:.03em}.lab::before{height:48px}
+.mono{font-size:32px;letter-spacing:.03em}
+.src{font-size:32px;line-height:1.25;top:936px;width:1680px;color:var(--text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .b{font-size:32px}
 .bl{font-size:38px}
-.meta{font-size:22px}
-.mx{font-size:30px}
-.jv{font-size:22px;letter-spacing:.02em;width:130px;margin-left:-10px}
-.src{color:var(--text-2)}
-.meta{color:var(--text-2)}
+.meta{font-size:32px;color:var(--text-2)}
+.mx{font-size:32px}
+.jv{font-family:var(--sans);font-size:32px;font-weight:600;letter-spacing:0;width:150px;margin-left:-20px;text-align:center;color:var(--text-2);white-space:nowrap}
+.mx.hd .mono,.mx .mono{font-size:32px}
+#notes{font-size:32px}
+.tr .h3{margin:2px 0 0!important;line-height:1.1}.tr .b{line-height:1.3}.tr .mono{line-height:1.1}
+.mono,.jv,.lab{margin:0}
 </style>
 </head>
 <body>
@@ -209,65 +211,66 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="num m a r" style="left:1000px;top:210px;--d:350ms"><span data-count="2.3" data-pre="US$" data-suf="bn" data-dec="1">US$2.3bn</span></p>
     <p class="b a r" style="left:1000px;top:370px;--d:450ms">Operating profit</p>
     <p class="mono a" data-step="1" style="left:120px;top:520px">Operating margin</p>
-    <p class="h1 a nowrap" data-step="1" style="left:120px;top:570px;--d:80ms">24.3% <span class="ink3">→</span> <span class="red">15.6%</span></p>
-    <p class="b a" data-step="1" style="left:120px;top:690px;--d:160ms">FY2025 → FY2026</p>
-    <p class="src a r" style="--d:600ms">Sources: Nintendo FY2026 Financial Results; Newzoo (2025); Nintendo/FT (2026). USD figures are approximate FX conversions.</p>
+    <p class="h1 a nowrap" data-step="1" style="left:120px;top:585px;--d:80ms">24.3% <span class="ink3">→</span> <span class="red">15.6%</span></p>
+    <p class="b a" data-step="1" style="left:120px;top:700px;--d:160ms">FY2025 → FY2026</p>
+    <p class="src a r" style="--d:600ms">Sources: Nintendo FY2026 results; Newzoo (2025); Nintendo/FT (2026). USD at approx. FX rates.</p>
   </section>
 
   <!-- ===================== J · JAPAN ===================== -->
   <section class="slide" data-id="japan" aria-roledescription="slide" aria-label="Japan: buyers rushed in, then demand fell a third">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Japan · Switch 2 weekly unit sales · price about $312 → $374 on 25 May 2026</p>
-    <h2 class="h2 a r" style="left:120px;top:170px;width:1500px;font-size:60px;--d:250ms">Buyers rushed in before the price rise, then demand fell a third below normal</h2>
-    <div class="a" style="left:541px;top:330px;width:3px;height:590px;background:var(--track)"></div>
-    <div class="a" style="left:977px;top:330px;width:3px;height:590px;background:var(--track)"></div>
-    <div class="a" style="left:120px;top:360px;width:1140px;height:520px">
-      <div class="bar" style="left:0;width:110px;--h:109px;background:var(--line-strong);--d:400ms"></div>
-      <div class="bar" style="left:136px;width:110px;--h:93px;background:var(--line-strong);--d:480ms"></div>
-      <div class="bar" style="left:272px;width:110px;--h:96px;background:var(--line-strong);--d:560ms"></div>
-      <div class="bar" data-step="1" style="left:436px;width:110px;--h:450px;background:var(--ink-3);--d:0ms"></div>
-      <div class="bar" data-step="1" style="left:572px;width:110px;--h:457px;background:var(--ink-3);--d:80ms"></div>
-      <div class="bar" data-step="1" style="left:708px;width:110px;--h:520px;background:var(--ink-3);--d:160ms"></div>
-      <div class="bar" data-step="2" style="left:872px;width:110px;--h:67px;background:var(--red-brand);--d:0ms"></div>
+    <h2 class="h2 a r" style="left:120px;top:160px;width:1500px;font-size:60px;--d:250ms">Buyers rushed in before the price rise, then demand fell a third below normal</h2>
+    <div class="a" style="left:541px;top:330px;width:3px;height:480px;background:var(--track)"></div>
+    <div class="a" style="left:977px;top:330px;width:3px;height:480px;background:var(--track)"></div>
+    <div class="a" style="left:120px;top:360px;width:1140px;height:440px">
+      <div class="bar" style="left:0;width:110px;--h:92px;background:var(--line-strong);--d:400ms"></div>
+      <div class="bar" style="left:136px;width:110px;--h:79px;background:var(--line-strong);--d:480ms"></div>
+      <div class="bar" style="left:272px;width:110px;--h:81px;background:var(--line-strong);--d:560ms"></div>
+      <div class="bar" data-step="1" style="left:436px;width:110px;--h:381px;background:var(--ink-3);--d:0ms"></div>
+      <div class="bar" data-step="1" style="left:572px;width:110px;--h:387px;background:var(--ink-3);--d:80ms"></div>
+      <div class="bar" data-step="1" style="left:708px;width:110px;--h:440px;background:var(--ink-3);--d:160ms"></div>
+      <div class="bar" data-step="2" style="left:872px;width:110px;--h:57px;background:var(--red-brand);--d:0ms"></div>
     </div>
-    <p class="mono a r jv" style="left:120px;top:700px;--d:900ms">52,058</p>
-    <p class="mono a r jv" style="left:256px;top:716px;--d:950ms">44,280</p>
-    <p class="mono a r jv" style="left:392px;top:713px;--d:1000ms">45,825</p>
-    <p class="mono a jv" data-step="1" style="left:556px;top:384px;--d:600ms">214,438</p>
-    <p class="mono a jv" data-step="1" style="left:692px;top:377px;--d:680ms">217,922</p>
-    <p class="mono a jv" data-step="1" style="left:828px;top:314px;--d:760ms">247,880</p>
-    <p class="mono a jv" data-step="2" style="left:992px;top:722px;color:var(--red-action);--d:500ms">31,751</p>
-    <p class="mono a r c" style="left:120px;top:900px;width:382px;--d:600ms">Before the announcement</p>
-    <p class="mono a c" data-step="1" style="left:556px;top:900px;width:382px">Announced, old price</p>
-    <p class="mono a c" data-step="2" style="left:932px;top:900px;width:240px;color:var(--red-action)">New price<br>25–31 May</p>
-    <p class="mono a r" style="left:1300px;top:752px;width:500px;--d:900ms">Average before the announcement: 47,388 a week</p>
-    <p class="num m a red" data-step="2" style="left:1290px;top:340px;--d:300ms"><span data-count="33" data-pre="−" data-suf="%" data-dec="0">−33%</span></p>
-    <p class="src a r" style="top:986px;--d:700ms">Source: Famitsu via Video Games Chronicle (4 June 2026); prices at about ¥160 per US$. Average = three weeks before 8 May.</p>
+    <p class="a r jv" style="left:120px;top:656px;--d:900ms">52,058</p>
+    <p class="a r jv" style="left:256px;top:669px;--d:950ms">44,280</p>
+    <p class="a r jv" style="left:392px;top:667px;--d:1000ms">45,825</p>
+    <p class="a jv" data-step="1" style="left:556px;top:367px;--d:600ms">214,438</p>
+    <p class="a jv" data-step="1" style="left:692px;top:361px;--d:680ms">217,922</p>
+    <p class="a jv" data-step="1" style="left:828px;top:306px;--d:760ms">247,880</p>
+    <p class="a jv" data-step="2" style="left:992px;top:626px;color:var(--red-action);--d:500ms">31,751</p>
+    <p class="mono a r c" style="left:120px;top:816px;width:400px;--d:600ms">Before the announcement</p>
+    <p class="mono a c" data-step="1" style="left:546px;top:816px;width:410px">Announced, old price</p>
+    <p class="mono a c" data-step="2" style="left:952px;top:816px;width:300px;color:var(--red-action)">New price<br>25–31 May</p>
+    <p class="mono a r" style="left:1300px;top:690px;width:500px;--d:900ms">Average before the announcement: 47,388 a week</p>
+    <p class="num m a red" data-step="2" style="left:1290px;top:320px;--d:300ms"><span data-count="33" data-pre="−" data-suf="%" data-dec="0">−33%</span></p>
+    <p class="b a" data-step="2" style="left:1300px;top:480px;width:500px;--d:420ms">First week at the new price, compared with the average week before the announcement</p>
+    <p class="src a r" style="--d:700ms">Source: Famitsu via VGC (4 June 2026); ¥160 per US$. Average = three weeks before 8 May.</p>
   </section>
 
   <!-- ===================== DANIEL · TWO-PART TARIFF ===================== -->
   <section class="slide" data-id="tariff" aria-roledescription="slide" aria-label="Nintendo's two-part tariff business model">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Economic concept</p>
     <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Nintendo’s two-part tariff business model</h2>
-    <p class="bl a r" style="left:120px;top:258px;width:1200px;--d:350ms">Hardware access + repeat software purchases</p>
-    <div class="a r" style="left:120px;top:370px;width:760px;--d:450ms">
+    <p class="bl a r" style="left:120px;top:258px;width:900px;--d:350ms">Hardware access + repeat software purchases</p>
+    <div class="a r tr" style="left:120px;top:335px;width:860px;--d:450ms">
       <p class="mono">1 · Console</p><p class="h3" style="margin:6px 0 2px">$449.99</p><p class="b">One-time access to Switch 2 ecosystem</p>
     </div>
-    <div class="a" data-step="1" style="left:120px;top:540px;width:760px">
+    <div class="a tr" data-step="1" style="left:120px;top:485px;width:860px">
       <p class="mono">2 · Games</p><p class="h3" style="margin:6px 0 2px">$79.99</p><p class="b">Mario Kart World; repeat game purchases</p>
     </div>
-    <div class="a" data-step="2" style="left:120px;top:710px;width:760px">
+    <div class="a tr" data-step="2" style="left:120px;top:635px;width:860px">
       <p class="mono">3 · Pricing trade-off</p><p class="h3" style="margin:6px 0 2px">Higher price → margin ↑</p><p class="b">But adoption ↓ and future software sales may fall</p>
     </div>
     <svg class="a r" style="left:0;top:0;width:1920px;height:1080px;pointer-events:none;--d:400ms" viewBox="0 0 1920 1080" aria-label="Total customer spending rises from $450 with no games to about $850 with five games">
-      <g font-family="Fira Mono, ui-monospace, monospace" font-size="24" fill="var(--ink-3)">
-        <text x="1040" y="340" fill="var(--ink-2)" letter-spacing="1">TOTAL CUSTOMER SPENDING</text><text x="1040" y="368" font-family="Fira Sans, system-ui, sans-serif" letter-spacing="0">Console price + $79.99 per game (illustrative)</text>
+      <g font-family="Fira Mono, ui-monospace, monospace" font-size="32" fill="var(--ink-3)">
+        <text x="1040" y="318" fill="var(--ink-2)" letter-spacing="1">TOTAL CUSTOMER SPENDING</text><text x="1040" y="360" font-family="Fira Sans, system-ui, sans-serif" letter-spacing="0">Console price + $79.99 per game (illustrative)</text>
         <g stroke="var(--track)" stroke-width="2">
           <line x1="1040" y1="400" x2="1760" y2="400"/><line x1="1040" y1="500" x2="1760" y2="500"/><line x1="1040" y1="600" x2="1760" y2="600"/><line x1="1040" y1="700" x2="1760" y2="700"/>
         </g>
         <line x1="1040" y1="800" x2="1760" y2="800" stroke="var(--ink)" stroke-width="2.5"/>
         <g text-anchor="end"><text x="1024" y="806">$450</text><text x="1024" y="706">$550</text><text x="1024" y="606">$650</text><text x="1024" y="506">$750</text><text x="1024" y="406">$850</text></g>
-        <g text-anchor="middle"><text x="1040" y="836">0</text><text x="1184" y="836">1</text><text x="1328" y="836">2</text><text x="1472" y="836">3</text><text x="1616" y="836">4</text><text x="1760" y="836">5</text>
-          <text x="1400" y="876" letter-spacing="1">NUMBER OF GAMES PURCHASED</text></g>
+        <g text-anchor="middle"><text x="1040" y="842">0</text><text x="1184" y="842">1</text><text x="1328" y="842">2</text><text x="1472" y="842">3</text><text x="1616" y="842">4</text><text x="1760" y="842">5</text>
+          <text x="1400" y="886" letter-spacing="1">NUMBER OF GAMES PURCHASED</text></g>
       </g>
     </svg>
     <div class="dot a r" style="left:1040px;top:800px;--d:700ms"></div>
@@ -276,7 +279,7 @@ input[type=file]{font:400 20px var(--sans)}
     <div class="dot a" data-step="1" style="left:1472px;top:560px;--d:460ms"></div>
     <div class="dot a" data-step="1" style="left:1616px;top:480px;--d:590ms"></div>
     <div class="dot a" data-step="1" style="left:1760px;top:400px;--d:720ms"></div>
-    <div class="a" data-step="2" style="left:120px;top:886px;width:1100px;--d:150ms">
+    <div class="a" data-step="2" style="left:120px;top:800px;width:860px;--d:150ms">
       <p class="mono" style="color:var(--red-action)">Economic takeaway</p>
       <p class="b" style="color:var(--text)">Maximise lifetime hardware + software profit, not console margin alone.</p>
     </div>
@@ -334,13 +337,13 @@ input[type=file]{font:400 20px var(--sans)}
   <section class="slide" data-id="diagram" aria-roledescription="slide" aria-label="Marginal cost shifts up, price follows partly">
         <h2 class="h2 a r" style="left:120px;top:130px;width:1680px;--d:250ms">Marginal cost shifts up. Price follows, partly.</h2>
     <svg class="a" id="diag" style="left:400px;top:270px;width:1120px;height:640px;overflow:visible" viewBox="0 0 1120 640" aria-label="Monopoly diagram: demand, marginal revenue, marginal cost shifting up by 162 dollars">
-      <g font-family="Fira Mono, ui-monospace, monospace" font-size="24" letter-spacing="1" fill="var(--ink-3)">
+      <g font-family="Fira Mono, ui-monospace, monospace" font-size="32" letter-spacing="1" fill="var(--ink-3)">
         <line x1="80" y1="600" x2="1080" y2="600" stroke="var(--ink)" stroke-width="2.5"/>
         <line x1="80" y1="600" x2="80" y2="10" stroke="var(--ink)" stroke-width="2.5"/>
         <text x="90" y="24" fill="var(--ink-2)">PRICE</text>
         <text x="1080" y="632" text-anchor="end" fill="var(--ink-2)">QUANTITY</text>
         <path class="draw" pathLength="1" d="M80 79.5 L1060 555.4" stroke="var(--ink)" stroke-width="4" fill="none" style="--d:400ms"/>
-        <text x="1060" y="540" text-anchor="end" fill="var(--ink)" font-weight="500">D</text>
+        <text x="1074" y="580" fill="var(--ink)" font-weight="500">D</text>
         <path class="draw" pathLength="1" d="M80 79.5 L615.9 600" stroke="var(--ink-2)" stroke-width="3" fill="none" style="--d:600ms"/>
         <text x="640" y="585" fill="var(--ink-2)" font-weight="500">MR</text>
         <g class="diag0">
@@ -379,7 +382,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="bl a r" style="left:120px;top:580px;width:700px;--d:400ms">Nintendo passed on $50 of ~$162</p>
     <p class="num a" data-step="1" style="left:1000px;top:340px"><span data-count="50" data-pre="" data-suf="%" data-dec="0">50%</span></p>
     <p class="bl a" data-step="1" style="left:1010px;top:580px;width:780px;--d:80ms">Textbook monopolist, linear demand: ≈ $531</p>
-    <p class="src a r" style="--d:700ms">Derived from Omdia estimate and Nintendo US price. True pass-through is higher if Nintendo’s contract cost rose less.</p>
+    <p class="src a r" style="--d:700ms">From Omdia estimate and Nintendo US price. Higher if Nintendo’s contract cost rose less.</p>
   </section>
 
   <section class="slide" data-id="platform" aria-roledescription="slide" aria-label="It's a platform">
@@ -391,18 +394,18 @@ input[type=file]{font:400 20px var(--sans)}
 
   <section class="slide" data-id="sameShock" aria-roledescription="slide" aria-label="Same shock, very different prices">
         <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Same shock. Very different prices.</h2>
-    <div class="a" style="left:120px;top:300px;width:1680px;height:560px">
-      <div class="bar" style="left:200px;width:300px;--h:92px;background:var(--red-brand);--d:400ms"></div>
-      <div class="bar" style="left:690px;width:300px;--h:250px;background:var(--ink-2);--d:520ms"></div>
-      <div class="bar" style="left:1180px;width:300px;--h:500px;background:var(--ink-2);--d:640ms"></div>
+    <div class="a" style="left:120px;top:300px;width:1680px;height:480px">
+      <div class="bar" style="left:200px;width:300px;--h:79px;background:var(--red-brand);--d:400ms"></div>
+      <div class="bar" style="left:690px;width:300px;--h:214px;background:var(--ink-2);--d:520ms"></div>
+      <div class="bar" style="left:1180px;width:300px;--h:429px;background:var(--ink-2);--d:640ms"></div>
     </div>
-    <p class="h3 a r c" style="left:320px;width:300px;top:700px;color:var(--red-action);--d:1100ms">+11%</p>
-    <p class="h3 a r c" style="left:810px;width:300px;top:540px;--d:1200ms">+30%</p>
-    <p class="h3 a r c" style="left:1300px;width:300px;top:290px;--d:1300ms">+60%</p>
-    <p class="b a r c" style="left:270px;width:400px;top:880px;--d:500ms"><b style="color:var(--text)">Switch 2</b><br><span class="mono nowrap">$449.99 → $499.99</span></p>
-    <p class="b a r c" style="left:760px;width:400px;top:880px;--d:600ms"><b style="color:var(--text)">PS5</b><br><span class="mono nowrap">$499.99 → $649.99</span></p>
-    <p class="b a r c" style="left:1250px;width:400px;top:880px;--d:700ms"><b style="color:var(--text)">Xbox Series X</b><br><span class="mono nowrap">$499.99 → $799.99</span></p>
-    <p class="src a r" style="top:1000px;--d:700ms">US list price now vs launch, as of Nov 2026. Nintendo, Sony and Microsoft announcements.</p>
+    <p class="h3 a r c" style="left:320px;width:300px;top:636px;color:var(--red-action);--d:1100ms">+11%</p>
+    <p class="h3 a r c" style="left:810px;width:300px;top:500px;--d:1200ms">+30%</p>
+    <p class="h3 a r c" style="left:1300px;width:300px;top:285px;--d:1300ms">+60%</p>
+    <p class="b a r c" style="left:270px;width:400px;top:800px;--d:500ms"><b style="color:var(--text)">Switch 2</b><br><span class="mono nowrap">$449.99 → $499.99</span></p>
+    <p class="b a r c" style="left:760px;width:400px;top:800px;--d:600ms"><b style="color:var(--text)">PS5</b><br><span class="mono nowrap">$499.99 → $649.99</span></p>
+    <p class="b a r c" style="left:1250px;width:400px;top:800px;--d:700ms"><b style="color:var(--text)">Xbox Series X</b><br><span class="mono nowrap">$499.99 → $799.99</span></p>
+    <p class="src a r" style="--d:700ms">US list price now vs launch, Nov 2026. Nintendo, Sony and Microsoft announcements.</p>
   </section>
 
   <section class="slide" data-id="build" aria-roledescription="slide" aria-label="Build vs harvest">
@@ -418,55 +421,57 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">Nintendo results, 5 Nov 2026: 2.67m units in the quarter</p>
   </section>
 
-  <section class="slide" data-id="call" aria-roledescription="slide" aria-label="The right call">
-    <p class="lab a r" style="left:0;right:0;top:300px;justify-content:center;--d:600ms">Our view</p>
-    <h2 class="disp a r c" style="left:120px;width:1680px;top:390px;--d:800ms">The right call<span class="endDot" style="opacity:0">.</span></h2>
-  </section>
+  
 
   <!-- ===================== CHRISTIAN · STRATEGY ===================== -->
   <section class="slide" data-id="elastic" aria-roledescription="slide" aria-label="The price rise cut sales sharply: demand is elastic">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Price elasticity · Sanyogita</p>
     <h2 class="h2 a r" style="left:120px;top:160px;width:1680px;--d:250ms">The price rise cut sales sharply: demand is elastic</h2>
     <svg class="a r" style="left:0;top:0;width:1920px;height:1080px;pointer-events:none;--d:350ms" viewBox="0 0 1920 1080" aria-label="Illustrative demand curve: a price rise from $449 to $499 gains a small revenue area and loses a larger one">
-      <g font-family="Fira Sans, system-ui, sans-serif" font-size="26" fill="var(--ink-3)">
-        <rect x="200" y="552.5" width="180" height="67.5" fill="rgba(250,57,49,.28)" stroke="var(--red-action)" stroke-width="2" stroke-dasharray="6 6"/>
-        <rect x="380" y="620" width="180" height="220" fill="rgba(255,255,255,.12)" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="6 6"/>
-        <text x="214" y="594" fill="var(--text)" font-weight="600" font-size="24">Revenue gained</text>
-        <text x="470" y="740" text-anchor="middle" fill="var(--text)" font-weight="600" font-size="24">Revenue lost</text>
-        <line x1="200" y1="840" x2="900" y2="840" stroke="var(--ink)" stroke-width="2.5"/>
-        <line x1="200" y1="840" x2="200" y2="330" stroke="var(--ink)" stroke-width="2.5"/>
-        <text x="210" y="352" fill="var(--ink-2)">Price</text>
-        <text x="900" y="874" text-anchor="end" fill="var(--ink-2)">Consoles sold</text>
-        <text x="188" y="560" text-anchor="end" fill="var(--ink)">$499</text>
-        <text x="188" y="628" text-anchor="end" fill="var(--ink)">$449</text>
-        <text x="886" y="732" fill="var(--red-action)" font-weight="700">D</text>
+      <g font-family="Fira Sans, system-ui, sans-serif" font-size="32" fill="var(--ink-3)">
+        <rect x="220" y="527.9" width="200" height="93.3" fill="rgba(250,57,49,.28)" stroke="var(--red-action)" stroke-width="2" stroke-dasharray="6 6"/>
+        <rect x="420" y="621.2" width="220" height="238.8" fill="rgba(255,255,255,.12)" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="6 6"/>
+        <text x="232" y="563" fill="var(--text)" font-weight="600">Revenue</text><text x="232" y="598" fill="var(--text)" font-weight="600">gained</text>
+        <text x="530" y="735" text-anchor="middle" fill="var(--text)" font-weight="600">Revenue</text><text x="530" y="771" text-anchor="middle" fill="var(--text)" font-weight="600">lost</text>
+        <line x1="220" y1="860" x2="940" y2="860" stroke="var(--ink)" stroke-width="2.5"/>
+        <line x1="220" y1="860" x2="220" y2="320" stroke="var(--ink)" stroke-width="2.5"/>
+        <text x="234" y="350" fill="var(--ink-2)">Price</text>
+        <text x="940" y="902" text-anchor="end" fill="var(--ink-2)">Consoles sold</text>
+        <text x="206" y="539" text-anchor="end" fill="var(--ink)">$499</text>
+        <text x="206" y="632" text-anchor="end" fill="var(--ink)">$449</text>
+        <text x="926" y="726" fill="var(--red-action)" font-weight="700">D</text>
       </g>
     </svg>
-    <div class="a r" style="left:380px;top:552.5px;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--red-action);--d:1100ms"></div>
-    <div class="a r" style="left:560px;top:620px;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--text);--d:1100ms"></div>
-    <div class="a r" style="left:1040px;top:330px;width:760px;--d:600ms"><p class="h3 red" style="font-size:36px">Elastic: |E| &gt; 1</p><p class="b">Buyers cut back more than the price rose, so revenue lost outweighs revenue gained.</p></div>
-    <div class="a" data-step="1" style="left:1040px;top:520px;width:760px"><p class="h3" style="font-size:36px">Why so elastic?</p><p class="b">$500 is a big spend for families. Rivals offer GTA 6. Year 2 of the console: research finds buyers most price-sensitive early.</p></div>
-    <div class="a" data-step="2" style="left:1040px;top:750px;width:760px"><p class="h3" style="font-size:36px">Nintendo admits it</p><p class="b">President Furukawa: the rise “raises the barrier for entry” for buyers.</p></div>
-    <p class="src a r" style="top:1000px;width:1500px;--d:700ms">Diagram illustrative. Sources: Nintendo investor Q&amp;A, 8 May 2026; Clements &amp; Ohashi (2005); Rockstar (GTA 6 platforms)</p>
+    <div class="a r" style="left:420px;top:527.9px;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:var(--red-action);--d:1100ms"></div>
+    <div class="a r" style="left:640px;top:621.2px;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:var(--text);--d:1100ms"></div>
+    <div class="a r" style="left:1040px;top:320px;width:760px;--d:600ms"><p class="h3 red">Elastic: |E| &gt; 1</p><p class="b">Buyers cut back more than the price rose, so revenue lost outweighs revenue gained.</p></div>
+    <div class="a" data-step="1" style="left:1040px;top:510px;width:760px"><p class="h3">Why so elastic?</p><p class="b">$500 is a big spend for families. Rivals offer GTA 6. Year 2 of the console: research finds buyers most price-sensitive early.</p></div>
+    <div class="a" data-step="2" style="left:1040px;top:755px;width:760px"><p class="h3">Nintendo admits it</p><p class="b">President Furukawa: the rise “raises the barrier for entry” for buyers.</p></div>
+    <p class="src a r" style="--d:700ms">Diagram illustrative. Sources: Nintendo Q&amp;A, 8 May 2026; Clements &amp; Ohashi (2005); Rockstar</p>
   </section>
 
-  <section class="slide" data-id="evidence" aria-roledescription="slide" aria-label="Sales fell hard. No second rise.">
-    <p class="lab a r" style="left:120px;top:96px;--d:150ms">The evidence · Jul–Sep 2026 vs a year earlier</p>
-    <h2 class="h2 a r" style="left:120px;top:160px;width:1680px;--d:250ms">Sales fell hard. No second rise.</h2>
-    <div class="a r" style="left:120px;top:290px;width:520px;--d:400ms"><p class="num m red"><span data-count="65" data-pre="−" data-suf="%" data-dec="0">−65%</span></p><p class="h3" style="font-size:36px;margin-top:10px">Japan</p><p class="b">First full quarter at the new price (+20%)</p></div>
-    <div class="a" data-step="1" style="left:700px;top:290px;width:520px"><p class="num m red"><span data-count="41" data-pre="−" data-suf="%" data-dec="0">−41%</span></p><p class="h3" style="font-size:36px;margin-top:10px">Worldwide</p><p class="b">2.67m consoles, against 4.54m a year earlier</p></div>
-    <div class="a" data-step="2" style="left:1280px;top:290px;width:520px"><p class="num m">0</p><p class="h3" style="font-size:36px;margin-top:10px">More rises</p><p class="b">Nintendo is “not considering” another price rise</p></div>
-    <p class="bl a" data-step="3" style="left:120px;top:700px;width:1680px;font-size:34px">Japan fell 31 points more than the Americas (old price until 1 Sep) → |E| ≈ 31% ÷ 20% ≈ <b style="color:var(--text)">1.5, elastic</b>. Close to research on young consoles (≈1.9).</p>
-    <p class="bl a" data-step="3" style="left:120px;top:820px;width:1680px;font-size:34px;color:var(--text);font-weight:600;--d:150ms">Elastic ≠ wrong: costs rose, so the profit-maximising price rose. Elastic demand meant passing on <span class="red">only part of the cost</span>, and stopping at one rise. That is what Nintendo did.</p>
-    <p class="src a r" style="top:1000px;width:1600px;--d:700ms">Sources: Nintendo results, Aug &amp; Nov 2026; Nintendo Q&amp;A, 8 May 2026; Nov 2026 briefing via Reuters; Clements &amp; Ohashi (2005). Rough estimate.</p>
+  <section class="slide" data-id="calc" aria-roledescription="slide" aria-label="Elasticity about 1.5: demand is elastic">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">Calculating elasticity · Jul–Sep 2026 vs a year earlier</p>
+    <h2 class="h2 a r" style="left:120px;top:160px;width:1680px;--d:250ms">Elasticity ≈ 1.5: demand is elastic</h2>
+    <div class="a r" style="left:120px;top:300px;width:400px;--d:400ms"><p class="mono">① Price change</p><p class="num m" style="margin-top:6px">+20%</p><p class="h3" style="margin-top:8px">Japan</p><p class="b">¥49,980 → ¥59,980</p></div>
+    <div class="a" data-step="1" style="left:560px;top:300px;width:400px"><p class="mono">② Sales change</p><p class="num m red" style="margin-top:6px">−65%</p><p class="h3" style="margin-top:8px">Japan</p><p class="b">1.08m → 0.38m</p></div>
+    <div class="a" data-step="2" style="left:1000px;top:300px;width:400px"><p class="mono">③ Without the rise</p><p class="num m ink3" style="margin-top:6px">−34%</p><p class="h3" style="margin-top:8px">Americas</p><p class="b">1.60m → 1.05m (old price until 1 Sep)</p></div>
+    <div class="a" data-step="3" style="left:1440px;top:300px;width:380px"><p class="mono">④ Elasticity</p><p class="num m red" style="margin-top:6px">1.5</p><p class="h3" style="margin-top:8px">(65 − 34) ÷ 20</p><p class="b">Extra fall due to price ÷ price rise</p></div>
+    <p class="bl a" data-step="4" style="left:120px;top:790px;width:1680px;color:var(--text);font-weight:600">Elastic ≠ wrong: costs rose, so the price had to rise. Elastic demand meant passing on <span class="red">only part of the cost</span> and stopping at one rise. That is what Nintendo did.</p>
+    <p class="src a r" style="--d:700ms">Sources: Nintendo results, Aug &amp; Nov 2026; price notice and Q&amp;A, 8 May 2026. Rough estimate.</p>
+  </section>
+
+  <section class="slide" data-id="call" aria-roledescription="slide" aria-label="The right call">
+    <p class="lab a r" style="left:0;right:0;top:300px;justify-content:center;--d:600ms">Our view</p>
+    <h2 class="disp a r c" style="left:120px;width:1680px;top:390px;--d:800ms">The right call<span class="endDot" style="opacity:0">.</span></h2>
   </section>
 
   <section class="slide mxs " data-id="strategy1" aria-roledescription="slide" aria-label="Strategy matrix">
     <h2 class="h2 a r" style="left:120px;top:150px;width:1680px;--d:250ms">Nintendo’s strategy of raising prices</h2>
     <div class="mx a r" style="left:300px;top:300px;width:320px;height:150px;--d:400ms">
       <svg width="320" height="150" style="position:absolute;inset:0"><line x1="16" y1="12" x2="304" y2="138" stroke="var(--ink-3)" stroke-width="2"/></svg>
-      <span class="mono" style="position:absolute;right:18px;top:18px;color:var(--text)">Nintendo</span>
-      <span class="mono" style="position:absolute;left:18px;bottom:18px;color:var(--text)">Competition</span>
+      <span style="position:absolute;right:14px;top:14px;color:var(--text);font:600 32px/1 var(--sans)">Nintendo</span>
+      <span style="position:absolute;left:14px;bottom:12px;color:var(--text);font:600 32px/1 var(--sans)">Competition</span>
     </div>
     <div class="mx hd a r" style="left:640px;top:300px;width:440px;height:150px;--d:400ms">Prices raised</div>
     <div class="mx hd a r ncol" style="left:1100px;top:300px;width:440px;height:150px;--d:400ms">Prices kept</div>
@@ -482,8 +487,8 @@ input[type=file]{font:400 20px var(--sans)}
     <h2 class="h2 a r" style="left:120px;top:150px;width:1680px;--d:0ms">Nintendo’s strategy of raising prices</h2>
     <div class="mx a r" style="left:300px;top:300px;width:320px;height:150px;--d:0ms">
       <svg width="320" height="150" style="position:absolute;inset:0"><line x1="16" y1="12" x2="304" y2="138" stroke="var(--ink-3)" stroke-width="2"/></svg>
-      <span class="mono" style="position:absolute;right:18px;top:18px;color:var(--text)">Nintendo</span>
-      <span class="mono" style="position:absolute;left:18px;bottom:18px;color:var(--text)">Competition</span>
+      <span style="position:absolute;right:14px;top:14px;color:var(--text);font:600 32px/1 var(--sans)">Nintendo</span>
+      <span style="position:absolute;left:14px;bottom:12px;color:var(--text);font:600 32px/1 var(--sans)">Competition</span>
     </div>
     <div class="mx hd a r" style="left:640px;top:300px;width:440px;height:150px;--d:0ms">Prices raised</div>
     <div class="mx hd a r ncol" style="left:1100px;top:300px;width:440px;height:150px;--d:0ms">Prices kept</div>
@@ -499,8 +504,8 @@ input[type=file]{font:400 20px var(--sans)}
     <h2 class="h2 a r" style="left:120px;top:150px;width:1680px;--d:0ms">Nintendo’s strategy of raising prices</h2>
     <div class="mx a r" style="left:300px;top:300px;width:320px;height:150px;--d:0ms">
       <svg width="320" height="150" style="position:absolute;inset:0"><line x1="16" y1="12" x2="304" y2="138" stroke="var(--ink-3)" stroke-width="2"/></svg>
-      <span class="mono" style="position:absolute;right:18px;top:18px;color:var(--text)">Nintendo</span>
-      <span class="mono" style="position:absolute;left:18px;bottom:18px;color:var(--text)">Competition</span>
+      <span style="position:absolute;right:14px;top:14px;color:var(--text);font:600 32px/1 var(--sans)">Nintendo</span>
+      <span style="position:absolute;left:14px;bottom:12px;color:var(--text);font:600 32px/1 var(--sans)">Competition</span>
     </div>
     <div class="mx hd a r" style="left:640px;top:300px;width:440px;height:150px;--d:0ms">Prices raised</div>
     <div class="mx hd a r ncol" style="left:1100px;top:300px;width:440px;height:150px;--d:0ms">Prices kept</div>
@@ -652,7 +657,7 @@ const CFG = {
   company: { ch: 'Context', theme: 'night', steps: 1, th: { p: P([120, 620], [300, 620], [480, 620], [660, 620], [840, 620], [1000, 620]) }, win: { x: 1180, y: 200, w: 620, h: 354 } },
   market:  { ch: 'Context', theme: 'night', steps: 2, th: { p: P([120, 450], [300, 450], [480, 450], [660, 450], [840, 450], [960, 450]) } },
   fin:     { ch: 'Context', theme: 'night', steps: 1, th: { p: P([120, 760], [300, 760], [480, 760], [660, 760], [840, 760], [960, 760]), head: false }, stepThread: [0, 1] },
-  japan:   { ch: 'Japan demand', theme: 'night', steps: 2, th: { p: P([120, 781], [344, 781], [568, 781], [792, 781], [1016, 781], [1240, 781]) } },
+  japan:   { ch: 'Japan demand', theme: 'night', steps: 2, th: { p: P([120, 716], [344, 716], [568, 716], [792, 716], [1016, 716], [1240, 716]) } },
   tariff:  { ch: 'Business model', theme: 'night', steps: 2, th: { p: P([1040, 800], [1184, 720], [1328, 640], [1472, 560], [1616, 480], [1760, 400]) }, stepThread: [0, 1, 1] },
   memOpen: { ch: 'Cost of memory', theme: 'night', th: { p: P([-20, 860], [400, 840], [800, 870], [1200, 830], [1600, 850], [1940, 840]) } },
   ai:      { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 640], [300, 640], [480, 640], [660, 640], [840, 640], [1000, 640]) } },
@@ -664,12 +669,12 @@ const CFG = {
   diagram: { ch: 'Cost of memory', theme: 'night', steps: 3, th: { p: P([120, 250], [240, 250], [360, 250], [480, 250], [600, 250], [720, 250]), e: 0, head: false } },
   passThrough: { ch: 'Cost of memory', theme: 'night', steps: 1, th: { p: P([120, 652], [220, 652], [320, 652], [420, 652], [520, 652], [600, 652]) } },
   platform:{ ch: 'Cost of memory', theme: 'night', th: { p: P([120, 470], [240, 470], [360, 470], [480, 470], [600, 470], [700, 470]) } },
-  sameShock:{ ch: 'Cost of memory', theme: 'night', th: { p: P([120, 860], [450, 860], [800, 860], [1150, 860], [1500, 860], [1800, 860]), head: false } },
+  sameShock:{ ch: 'Cost of memory', theme: 'night', th: { p: P([120, 780], [450, 780], [800, 780], [1150, 780], [1500, 780], [1800, 780]), head: false } },
   build:   { ch: 'Cost of memory', theme: 'night', steps: 1, th: { p: P([120, 440], [300, 440], [480, 440], [660, 440], [840, 440], [960, 440]) } },
   minus41: { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 552], [240, 552], [360, 552], [480, 552], [600, 552], [700, 552]) } },
-  call:    { ch: 'Cost of memory', theme: 'night', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
-  elastic: { ch: 'Elasticity', theme: 'night', steps: 2, th: { p: P([240, 500], [368, 548], [496, 596], [624, 644], [752, 692], [880, 740]), head: false } },
-  evidence:{ ch: 'Elasticity', theme: 'night', steps: 3, th: { p: P([120, 640], [450, 640], [800, 640], [1150, 640], [1500, 640], [1800, 640]), head: false }, stepThread: [.3, .64, 1, 1] },
+  call:    { ch: 'Our view', theme: 'night', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
+  elastic: { ch: 'Elasticity', theme: 'night', steps: 2, th: { p: P([260, 460], [392, 516], [524, 572], [656, 628], [788, 684], [920, 740]), head: false } },
+  calc:    { ch: 'Elasticity', theme: 'night', steps: 4, th: { p: P([120, 760], [450, 760], [800, 760], [1150, 760], [1500, 760], [1800, 760]), head: false }, stepThread: [.24, .5, .76, 1, 1] },
   strategy1:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
   strategy2:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
   strategy3:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
@@ -696,7 +701,7 @@ const NOTES = {
   build: "They are harvesting mature bases; Nintendo, in year two, is still building one.",
   minus41: "Sales fell forty-one per cent last quarter, but that compares with launch-year demand, so it isn't clean evidence of the price effect.\n\nIf you run long, cut this sentence.",
   elastic: "Pranav showed why the price had to rise. Daniel warned it could keep buyers out. Was he right? Yes. Here the price goes from 449 to 499 dollars. On a fairly flat demand curve, buyers cut back by more than the price rose: the revenue lost from fewer buyers is bigger than the revenue gained. That is elastic demand. Why? 500 dollars is a big spend for families, rivals now have GTA 6, and the console is only in year two, when research finds buyers are most price-sensitive. Even Nintendo’s president called the rise a barrier to buying.",
-  evidence: "The numbers back this up. In Japan, the first full quarter at the new price, sales fell 65%. Worldwide, console sales fell 41%. Comparing Japan with the Americas, which kept the old price until 1 September, Japan fell about 31 points more. Divide by the 20% rise and elasticity is about 1.5: elastic, close to research on young consoles. So was the rise wrong? No. Costs rose, so the profit-maximising price rose too. What elastic demand changes is how much you can pass on. Nintendo said it passed on only a portion of its costs, and it has now ruled out a second rise. That is exactly the right response to elastic demand. Rivals raised prices too, PS5 by about 18%, so Switch 2 stayed relatively good value. Christian will now explain why we agree.",
+  calc: "Here is how we calculated it. One: Japan’s price rose 20%. Two: in the first full quarter at the new price, Japan’s sales fell 65% compared with a year earlier. Three: but some of that would have happened anyway, so we compare with the Americas, which kept the old price until September. They fell 34%. Four: the extra fall in Japan, 31 points, is the price effect. Divide by the 20% rise and elasticity is about 1.5. Above 1, so elastic, and close to research on young consoles. So was raising the price a mistake? No. Costs went up, so the price had to go up. But with elastic demand, Nintendo could only pass on part of the cost, and it has ruled out a second rise. That is exactly the right response. Rivals raised their prices too, so Switch 2 stayed relatively good value. Christian will now explain why we agree.",
   call: "Our view: the right call. The next lever should be software and bundles, not a second hardware rise.",
 };
 const S = slidesEl.map(el => { const c = { ...CFG[el.dataset.id] }; c.id = el.dataset.id; c.el = el; c.steps = c.steps || 0; c.title = el.getAttribute('aria-label'); return c; });
