@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The cost of memory</title>
+<title>Raising the price of Switch 2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@500&family=Fira+Sans:wght@400;600;700;800;900&display=block" rel="stylesheet">
 <style>
@@ -123,10 +123,24 @@ input[type=file]{font:400 20px var(--sans)}
 /* reduced motion */
 .rm .r,.rm [data-step]{transform:none!important;transition-duration:.2s!important;transition-delay:0s!important}
 .rm .bar,.rm .fill,.rm svg .draw,.rm .block,.rm #window img,.rm .mcg{transition-duration:.2s!important;transition-delay:0s!important}
+/* final deck additions */
+.slide.on [data-step].bar:not(.shown){height:0}
+.jv{white-space:nowrap;width:110px;text-align:center;color:var(--text-2)}
+.mx{position:absolute;border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 28px;font:600 28px/1.3 var(--sans);transition:opacity .45s var(--ease-standard),border-color .45s,background-color .45s,transform .42s var(--ease-standard)}
+.mx.hd{background:transparent;color:var(--text);font-weight:700}
+.mx.cell{background:#fff;border:2px solid var(--line);color:var(--ink-2);font-weight:400}
+.mx.cell.bad{color:var(--ink-3)}
+.slide.on.s1 .crow{opacity:.28}
+.slide.on.s2 .ncol{opacity:.28}
+.slide.on.s2 #cellWin{border-color:var(--red-brand);border-width:4px;color:var(--ink);font-weight:600}
+.gcard{position:absolute;border-radius:24px;background:#fff;border:2px solid var(--line);box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:flex-end;padding:20px;font:500 18px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+#notes{position:absolute;left:0;right:0;bottom:0;z-index:8;background:rgba(17,19,21,.92);color:#fff;font:400 26px/1.5 var(--sans);padding:36px 120px 48px;max-height:460px;overflow:auto;transform:translateY(105%);transition:transform .35s var(--ease-standard);white-space:pre-line}
+#notes.open{transform:none}
+#notes b{display:block;font:500 18px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#9EA3C0;margin-bottom:14px}
 </style>
 </head>
 <body>
-<main id="deck" tabindex="-1" aria-roledescription="presentation" aria-label="The cost of memory">
+<main id="deck" tabindex="-1" aria-roledescription="presentation" aria-label="Raising the price of Switch 2">
 <div id="stage" data-theme="red">
   <div id="field"></div>
   <div id="window" aria-hidden="true"><img alt=""><img alt=""></div>
@@ -134,41 +148,36 @@ input[type=file]{font:400 20px var(--sans)}
 
   <div id="slides">
 
-  <!-- 1 · Title -->
-  <section class="slide" aria-roledescription="slide" aria-label="1: The cost of memory">
-    <p class="lab a r" style="left:0;right:0;top:250px;justify-content:center;--d:500ms">Managerial Economics · Nintendo Switch 2</p>
-    <h1 class="disp a r c" style="left:120px;width:1680px;top:340px;--d:700ms">The cost of memory.</h1>
-    <p class="bl a r c" style="left:360px;width:1200px;top:560px;color:var(--text-2);--d:1000ms">How rising marginal costs shaped the Switch 2 price, in the short run and the long run.</p>
-    <p class="mono a r c" style="left:0;right:0;top:720px;color:var(--text-3);--d:1200ms">Pranav Pagar</p>
-    <p id="hint" class="a">Press → to begin · ? for keys</p>
+  <!-- ===================== OPENING ===================== -->
+  <section class="slide" data-id="title" aria-roledescription="slide" aria-label="Raising the price of Switch 2">
+    <p class="lab a r" style="left:0;right:0;top:250px;justify-content:center;--d:500ms">Managerial Economics · Group case</p>
+    <h1 class="disp a r c" style="left:120px;width:1680px;top:300px;--d:700ms">Raising the price of Switch 2.</h1>
+    <p class="bl a r c" style="left:360px;width:1200px;top:650px;--d:1000ms">Was Nintendo’s 2026 decision the right call?</p>
   </section>
 
-  <!-- 2 · Our case -->
-  <section class="slide" aria-roledescription="slide" aria-label="2: Our case">
+  <!-- ===================== WENDY · CONTEXT ===================== -->
+  <section class="slide" data-id="case" aria-roledescription="slide" aria-label="Nintendo and the global console market">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Our case</p>
-    <h2 class="h1 a r" style="left:120px;top:250px;width:820px;--d:300ms">Nintendo’s 2026 decision to raise Switch 2 prices</h2>
-    <p class="bl a r" style="left:120px;top:640px;width:760px;--d:450ms">First, the background: the company, the market it plays in, and its latest numbers.</p>
+    <h2 class="h1 a r" style="left:120px;top:230px;width:820px;--d:300ms">Nintendo &amp; the global console market</h2>
+    <p class="bl a r" style="left:120px;top:600px;width:780px;--d:450ms">Nintendo’s 2026 decision to raise Switch 2 prices. First, the company, its market and its latest numbers.</p>
     <figure class="sr"><figcaption>Nintendo Switch 2 console with Mario Kart World artwork</figcaption></figure>
   </section>
 
-  <!-- 3 · Company -->
-  <section class="slide" aria-roledescription="slide" aria-label="3: Company">
+  <section class="slide" data-id="company" aria-roledescription="slide" aria-label="Company">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">1 · Company</p>
     <p class="num m a r red" style="left:120px;top:210px;--d:250ms">1889</p>
     <h2 class="h2 a r" style="left:120px;top:370px;width:900px;--d:350ms">Playing-card company</h2>
-    <p class="bl a" data-step="1" style="left:120px;top:470px;width:920px">→ Video games: the Switch, Mario and Zelda</p>
-    <p class="bl a" data-step="2" style="left:120px;top:530px;width:920px">Hybrid console: play at home on a TV, or as a handheld</p>
+    <p class="bl a" data-step="1" style="left:120px;top:470px;width:960px">→ Video games: the Switch, Mario and Zelda</p>
+    <p class="bl a" data-step="2" style="left:120px;top:530px;width:960px">Hybrid console: play at home on a TV, or as a handheld</p>
     <div class="dot a r" style="left:160px;top:820px;--d:900ms"></div>
     <p class="mono a r" style="left:120px;top:850px;--d:900ms">1889 · Cards</p>
     <div class="dot a" data-step="1" style="left:1280px;top:820px"></div>
     <p class="mono a" data-step="1" style="left:1180px;top:850px;width:220px;text-align:center">2017 · Switch</p>
     <div class="dot a" data-step="2" style="left:1720px;top:820px"></div>
     <p class="mono a" data-step="2" style="left:1560px;top:850px;width:240px;text-align:right">2025 · Switch 2</p>
-    <p class="src a credit" style="display:none"></p>
   </section>
 
-  <!-- 4 · Market -->
-  <section class="slide" aria-roledescription="slide" aria-label="4: Market">
+  <section class="slide" data-id="market" aria-roledescription="slide" aria-label="Market">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">2 · Market</p>
     <p class="num m a r" style="left:120px;top:210px;--d:250ms"><span data-count="44.7" data-pre="US$" data-suf="bn" data-dec="1">US$44.7bn</span></p>
     <p class="b a r" style="left:120px;top:370px;width:820px;--d:400ms">Console games and services, 2025 (excluding hardware)</p>
@@ -179,17 +188,12 @@ input[type=file]{font:400 20px var(--sans)}
       </div>
     </div>
     <p class="mono a" data-step="2" style="left:1040px;top:470px">vs. rivals</p>
-    <div class="a" data-step="2" style="left:1040px;top:520px;width:760px;--d:60ms">
-      <p class="h3" style="font-size:36px">PlayStation</p><p class="b"><span class="mono">TA</span>&nbsp; Serious gamers, best graphics</p>
-    </div>
-    <div class="a" data-step="2" style="left:1040px;top:680px;width:760px;--d:140ms">
-      <p class="h3" style="font-size:36px">Xbox</p><p class="b"><span class="mono">TA</span>&nbsp; Value seekers, PC and console</p>
-    </div>
+    <div class="a" data-step="2" style="left:1040px;top:520px;width:760px;--d:60ms"><p class="h3" style="font-size:36px">PlayStation</p><p class="b"><span class="mono">TA</span>&nbsp; Serious gamers, best graphics</p></div>
+    <div class="a" data-step="2" style="left:1040px;top:680px;width:760px;--d:140ms"><p class="h3" style="font-size:36px">Xbox</p><p class="b"><span class="mono">TA</span>&nbsp; Value seekers, PC and console</p></div>
     <p class="src a r" style="--d:600ms">Source: Newzoo (2025).</p>
   </section>
 
-  <!-- 5 · Financials -->
-  <section class="slide" aria-roledescription="slide" aria-label="5: Financials">
+  <section class="slide" data-id="fin" aria-roledescription="slide" aria-label="Financials">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">3 · Financials · FY2026 (year to March 2026)</p>
     <p class="num m a r" style="left:120px;top:210px;--d:250ms"><span data-count="14.5" data-pre="US$" data-suf="bn" data-dec="1">US$14.5bn</span></p>
     <p class="b a r" style="left:120px;top:370px;--d:350ms">Revenue, about 2× year on year</p>
@@ -200,11 +204,87 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="b a" data-step="1" style="left:120px;top:690px;--d:160ms">FY2025 → FY2026</p>
     <p class="mono a" data-step="1" style="left:1000px;top:540px">FY2025</p>
     <p class="mono a" data-step="1" style="left:1800px;top:540px;transform:translateX(-100%)!important;white-space:nowrap">FY2026</p>
-    <p class="src a r" style="--d:600ms">Sources: Nintendo FY2026 Financial Results; Nintendo/FT (2026). USD figures are approximate FX conversions.</p>
+    <p class="src a r" style="--d:600ms">Sources: Nintendo FY2026 Financial Results; Newzoo (2025); Nintendo/FT (2026). USD figures are approximate FX conversions.</p>
   </section>
 
-  <!-- 6 · AI ate the memory -->
-  <section class="slide" aria-roledescription="slide" aria-label="6: AI ate the memory">
+  <!-- ===================== J · JAPAN ===================== -->
+  <section class="slide" data-id="japan" aria-roledescription="slide" aria-label="Japan: buyers rushed in, then demand fell a third">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">Japan · Switch 2 weekly unit sales · price about $312 → $374 on 25 May 2026</p>
+    <h2 class="h2 a r" style="left:120px;top:170px;width:1500px;font-size:60px;--d:250ms">Buyers rushed in before the price rise, then demand fell a third below normal</h2>
+    <div class="a" style="left:541px;top:330px;width:3px;height:590px;background:var(--track)"></div>
+    <div class="a" style="left:977px;top:330px;width:3px;height:590px;background:var(--track)"></div>
+    <div class="a" style="left:120px;top:360px;width:1140px;height:520px">
+      <div class="bar" style="left:0;width:110px;--h:109px;background:var(--line-strong);--d:400ms"></div>
+      <div class="bar" style="left:136px;width:110px;--h:93px;background:var(--line-strong);--d:480ms"></div>
+      <div class="bar" style="left:272px;width:110px;--h:96px;background:var(--line-strong);--d:560ms"></div>
+      <div class="bar" data-step="1" style="left:436px;width:110px;--h:450px;background:var(--ink-3);--d:0ms"></div>
+      <div class="bar" data-step="1" style="left:572px;width:110px;--h:457px;background:var(--ink-3);--d:80ms"></div>
+      <div class="bar" data-step="1" style="left:708px;width:110px;--h:520px;background:var(--ink-3);--d:160ms"></div>
+      <div class="bar" data-step="2" style="left:872px;width:110px;--h:67px;background:var(--red-brand);--d:0ms"></div>
+    </div>
+    <p class="mono a r jv" style="left:120px;top:700px;--d:900ms">52,058</p>
+    <p class="mono a r jv" style="left:256px;top:716px;--d:950ms">44,280</p>
+    <p class="mono a r jv" style="left:392px;top:713px;--d:1000ms">45,825</p>
+    <p class="mono a jv" data-step="1" style="left:556px;top:384px;--d:600ms">214,438</p>
+    <p class="mono a jv" data-step="1" style="left:692px;top:377px;--d:680ms">217,922</p>
+    <p class="mono a jv" data-step="1" style="left:828px;top:314px;--d:760ms">247,880</p>
+    <p class="mono a jv" data-step="2" style="left:992px;top:722px;color:var(--red-action);--d:500ms">31,751</p>
+    <p class="mono a r c" style="left:120px;top:900px;width:382px;--d:600ms">Before the announcement</p>
+    <p class="mono a c" data-step="1" style="left:556px;top:900px;width:382px">Announced, old price</p>
+    <p class="mono a c" data-step="2" style="left:932px;top:900px;width:240px;color:var(--red-action)">New price<br>25–31 May</p>
+    <p class="mono a r" style="left:1300px;top:752px;width:500px;--d:900ms">Average before the announcement: 47,388 a week</p>
+    <p class="num m a red" data-step="2" style="left:1290px;top:340px;--d:300ms"><span data-count="33" data-pre="−" data-suf="%" data-dec="0">−33%</span></p>
+    <p class="b a" data-step="2" style="left:1300px;top:500px;width:500px;--d:420ms">First week at the new price, compared with the average week before the announcement</p>
+    <p class="src a r" style="top:986px;--d:700ms">Source: Famitsu via Video Games Chronicle (4 June 2026); prices at about ¥160 per US$. Average = three weeks before 8 May.</p>
+  </section>
+
+  <!-- ===================== DANIEL · TWO-PART TARIFF ===================== -->
+  <section class="slide" data-id="tariff" aria-roledescription="slide" aria-label="Nintendo's two-part tariff business model">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">Economic concept</p>
+    <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Nintendo’s two-part tariff business model</h2>
+    <p class="bl a r" style="left:120px;top:258px;width:1200px;--d:350ms">Hardware access + repeat software purchases</p>
+    <div class="a r" style="left:120px;top:370px;width:760px;--d:450ms">
+      <p class="mono">1 · Console</p><p class="h3" style="margin:6px 0 2px">$449.99</p><p class="b">One-time access to the Switch 2 ecosystem</p>
+    </div>
+    <div class="a" data-step="1" style="left:120px;top:540px;width:760px">
+      <p class="mono">2 · Games</p><p class="h3" style="margin:6px 0 2px">$79.99</p><p class="b">Mario Kart World; repeat game purchases</p>
+    </div>
+    <div class="a" data-step="2" style="left:120px;top:710px;width:760px">
+      <p class="mono">3 · Pricing trade-off</p><p class="h3" style="margin:6px 0 2px">Higher price → margin ↑</p><p class="b">But adoption ↓ and future software sales may fall</p>
+    </div>
+    <svg class="a r" style="left:0;top:0;width:1920px;height:1080px;pointer-events:none;--d:400ms" viewBox="0 0 1920 1080" aria-label="Total customer spending rises from $450 with no games to about $850 with five games">
+      <g font-family="Fira Mono, ui-monospace, monospace" font-size="18" fill="var(--ink-3)">
+        <text x="1040" y="350" fill="var(--ink-2)" letter-spacing="1">TOTAL CUSTOMER SPENDING</text>
+        <g stroke="var(--track)" stroke-width="2">
+          <line x1="1040" y1="400" x2="1760" y2="400"/><line x1="1040" y1="500" x2="1760" y2="500"/><line x1="1040" y1="600" x2="1760" y2="600"/><line x1="1040" y1="700" x2="1760" y2="700"/>
+        </g>
+        <line x1="1040" y1="800" x2="1760" y2="800" stroke="var(--ink)" stroke-width="2.5"/>
+        <g text-anchor="end"><text x="1024" y="806">$450</text><text x="1024" y="706">$550</text><text x="1024" y="606">$650</text><text x="1024" y="506">$750</text><text x="1024" y="406">$850</text></g>
+        <g text-anchor="middle"><text x="1040" y="836">0</text><text x="1184" y="836">1</text><text x="1328" y="836">2</text><text x="1472" y="836">3</text><text x="1616" y="836">4</text><text x="1760" y="836">5</text>
+          <text x="1400" y="876" letter-spacing="1">NUMBER OF GAMES PURCHASED</text></g>
+      </g>
+    </svg>
+    <div class="dot a r" style="left:1040px;top:800px;--d:700ms"></div>
+    <div class="dot a" data-step="1" style="left:1184px;top:720px;--d:200ms"></div>
+    <div class="dot a" data-step="1" style="left:1328px;top:640px;--d:330ms"></div>
+    <div class="dot a" data-step="1" style="left:1472px;top:560px;--d:460ms"></div>
+    <div class="dot a" data-step="1" style="left:1616px;top:480px;--d:590ms"></div>
+    <div class="dot a" data-step="1" style="left:1760px;top:400px;--d:720ms"></div>
+    <div class="a" data-step="2" style="left:120px;top:872px;width:1100px;--d:150ms">
+      <p class="mono" style="color:var(--red-action)">Economic takeaway</p>
+      <p class="b" style="color:var(--text)">Maximise lifetime hardware + software profit, not console margin alone.</p>
+    </div>
+    <p class="src a r" style="top:1000px;width:1400px;--d:700ms">Illustrative: console price + $79.99 per game. An analogy rather than a textbook two-part tariff.</p>
+  </section>
+
+  <!-- ===================== PRANAV · COST OF MEMORY ===================== -->
+  <section class="slide" data-id="memOpen" aria-roledescription="slide" aria-label="The cost of memory">
+    <p class="lab a r" style="left:120px;top:250px;--d:300ms">Managerial Economics · Nintendo Switch 2</p>
+    <h2 class="disp a r" style="left:120px;top:340px;width:1680px;--d:450ms">The cost of memory.</h2>
+    <p class="bl a r" style="left:120px;top:560px;width:1100px;--d:650ms">How rising marginal costs shaped the Switch 2 price, in the short run and the long run.</p>
+  </section>
+
+  <section class="slide" data-id="ai" aria-roledescription="slide" aria-label="AI ate the memory">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">The cost shock</p>
     <h2 class="disp a r" style="left:120px;top:240px;width:1680px;font-size:150px;--d:300ms">AI ate the memory.</h2>
     <p class="bl a r" style="left:120px;top:420px;width:980px;--d:450ms">Memory makers moved capacity to data-centre chips. Consumer DRAM got scarce, and expensive.</p>
@@ -218,8 +298,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:800ms">Illustrative, not to scale.</p>
   </section>
 
-  <!-- 7 · +80% -->
-  <section class="slide" aria-roledescription="slide" aria-label="7: Mobile DRAM contract prices up 80 percent">
+  <section class="slide" data-id="dram" aria-roledescription="slide" aria-label="Mobile DRAM contract prices up 80 percent">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Mobile DRAM contract prices</p>
     <p class="num a r red" style="left:110px;top:230px;--d:250ms"><span data-count="80" data-pre="+" data-suf="%" data-dec="0">+80%</span></p>
     <p class="bl a r" style="left:120px;top:470px;width:760px;--d:450ms">In a single quarter. The same type of memory the Switch 2 uses.</p>
@@ -228,8 +307,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">TrendForce, May 2026: LPDDR5X contract prices +78–83% QoQ, Q2 2026.</p>
   </section>
 
-  <!-- 8 · +$162 -->
-  <section class="slide" aria-roledescription="slide" aria-label="8: Plus 162 dollars per console">
+  <section class="slide" data-id="usd162" aria-roledescription="slide" aria-label="Plus 162 dollars per console">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Per console</p>
     <p class="num a r" style="left:110px;top:230px;--d:250ms"><span data-count="162" data-pre="+$" data-suf="" data-dec="0">+$162</span></p>
     <p class="bl a r" style="left:120px;top:560px;width:900px;--d:450ms">Rise in the market price of a Switch 2’s 12GB memory and 256GB storage.</p>
@@ -238,8 +316,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">Omdia estimate, Q2 2025 → Q2 2026. Market price, not Nintendo’s contract price.</p>
   </section>
 
-  <!-- 9 · 1 in 5 -->
-  <section class="slide" aria-roledescription="slide" aria-label="9: Memory is one in five of hardware cost">
+  <section class="slide" data-id="oneIn5" aria-roledescription="slide" aria-label="Memory is one in five of hardware cost">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Memory’s share of Switch 2 hardware cost</p>
     <p class="num a r" style="left:110px;top:230px;--d:250ms">1 in 5</p>
     <p class="bl a r" style="left:120px;top:470px;width:900px;--d:400ms">Big enough to move marginal cost. This is a real shift, not noise.</p>
@@ -252,8 +329,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">TrendForce estimate for 2026: 21–23% of hardware cost.</p>
   </section>
 
-  <!-- 10 · First, absorb -->
-  <section class="slide" aria-roledescription="slide" aria-label="10: First, absorb">
+  <section class="slide" data-id="absorb" aria-roledescription="slide" aria-label="First, absorb">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Short run</p>
     <h2 class="h1 a r" style="left:120px;top:220px;width:760px;--d:300ms">First, absorb.</h2>
     <p class="bl a r" style="left:120px;top:360px;width:720px;--d:450ms">Inventory and long-term supply deals meant cost of sales lagged the market. In February, no price decision.</p>
@@ -269,17 +345,15 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">Schematic. Nintendo Q&amp;A, 4 Feb 2026 and 6 Nov 2026.</p>
   </section>
 
-  <!-- 11 · Then, pass on part -->
-  <section class="slide" aria-roledescription="slide" aria-label="11: Then, pass on part">
+  <section class="slide" data-id="passOn" aria-roledescription="slide" aria-label="Then, pass on part">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Long run · Costs judged persistent</p>
     <h2 class="h2 a r" style="left:120px;top:200px;--d:250ms">Then, pass on part.</h2>
-    <p class="h1 a r nowrap" style="left:120px;top:330px;--d:400ms"><span class="ink3" id="oldP">$449.99</span> <span class="ink3">→</span> <span data-count="499.99" data-pre="$" data-suf="" data-dec="2" data-from="449.99" class="red">$499.99</span></p>
+    <p class="h1 a r nowrap" style="left:120px;top:330px;--d:400ms"><span class="ink3">$449.99</span> <span class="ink3">→</span> <span data-count="499.99" data-pre="$" data-suf="" data-dec="2" data-from="449.99" class="red">$499.99</span></p>
     <p class="bl a r" style="left:120px;top:540px;width:900px;--d:600ms">US price from 1 September 2026.<br>UK £395.99 → £419.99.</p>
     <p class="src a r" style="--d:700ms">Nintendo price revision notice, 8 May 2026.</p>
   </section>
 
-  <!-- 12 · Diagram -->
-  <section class="slide" aria-roledescription="slide" aria-label="12: Marginal cost shifts up, price follows partly">
+  <section class="slide" data-id="diagram" aria-roledescription="slide" aria-label="Marginal cost shifts up, price follows partly">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Monopoly pricing</p>
     <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Marginal cost shifts up. Price follows, partly.</h2>
     <svg class="a" id="diag" style="left:100px;top:300px;width:1120px;height:640px;overflow:visible" viewBox="0 0 1120 640" aria-label="Monopoly diagram: demand, marginal revenue, marginal cost shifting up by 162 dollars">
@@ -325,8 +399,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">Schematic, not to scale; linear demand assumed. D, MR, MC₀ → MC₁ (+$162).</p>
   </section>
 
-  <!-- 13 · Pass-through -->
-  <section class="slide" aria-roledescription="slide" aria-label="13: Cost pass-through">
+  <section class="slide" data-id="passThrough" aria-roledescription="slide" aria-label="Cost pass-through">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Cost pass-through</p>
     <p class="num a r red" style="left:110px;top:240px;--d:250ms"><span data-count="31" data-pre="" data-suf="%" data-dec="0">31%</span></p>
     <p class="bl a r" style="left:120px;top:480px;width:700px;--d:400ms">Nintendo passed on $50 of ~$162</p>
@@ -338,21 +411,19 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms">Derived from the Omdia estimate and Nintendo’s US price. True pass-through is higher if Nintendo’s contract cost rose less.</p>
   </section>
 
-  <!-- 14 · It's a platform -->
-  <section class="slide" aria-roledescription="slide" aria-label="14: It's a platform">
+  <section class="slide" data-id="platform" aria-roledescription="slide" aria-label="It's a platform">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Why stop short</p>
     <h2 class="h1 a r" style="left:120px;top:200px;width:1100px;--d:300ms">It’s a platform.</h2>
     <p class="bl a r" style="left:120px;top:330px;width:1000px;--d:450ms">Every extra player buys games and subscriptions. About <b class="red">2.5 games per console</b> in year one.</p>
     <p class="mono a r" style="left:120px;top:880px;width:520px;text-align:center;--d:700ms">1 console</p>
-    <div class="card a" data-step="1" style="left:760px;top:560px;width:240px;height:300px" data-slot="mario"></div>
-    <div class="card a" data-step="1" style="left:1040px;top:560px;width:240px;height:300px;--d:120ms" data-slot="zelda"></div>
-    <div class="card a" data-step="1" style="left:1320px;top:560px;width:120px;height:300px;--d:240ms" data-slot="pokemon"></div>
+    <div class="gcard a" data-step="1" style="left:760px;top:560px;width:240px;height:300px"><span>Game</span></div>
+    <div class="gcard a" data-step="1" style="left:1040px;top:560px;width:240px;height:300px;--d:120ms"><span>Game</span></div>
+    <div class="gcard a" data-step="1" style="left:1320px;top:560px;width:120px;height:300px;--d:240ms"><span>½</span></div>
     <p class="mono a" data-step="1" style="left:760px;top:908px;width:680px;text-align:center;--d:300ms">≈ 2.5 games</p>
-    <p class="src a r" style="--d:700ms">Nintendo FY3/26: 19.86m consoles, 48.71m Switch 2 games sold. <span class="credit"></span></p>
+    <p class="src a r" style="--d:700ms">Nintendo FY3/26: 19.86m consoles, 48.71m Switch 2 games sold.</p>
   </section>
 
-  <!-- 15 · Same shock -->
-  <section class="slide" aria-roledescription="slide" aria-label="15: Same shock, very different prices">
+  <section class="slide" data-id="sameShock" aria-roledescription="slide" aria-label="Same shock, very different prices">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">US list price now vs launch</p>
     <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Same shock. Very different prices.</h2>
     <div class="a" style="left:120px;top:300px;width:1680px;height:560px">
@@ -369,8 +440,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="top:1000px;--d:700ms">US list price now vs launch, as of Nov 2026. Nintendo, Sony and Microsoft announcements.</p>
   </section>
 
-  <!-- 16 · Build vs harvest -->
-  <section class="slide" aria-roledescription="slide" aria-label="16: Build vs harvest">
+  <section class="slide" data-id="build" aria-roledescription="slide" aria-label="Build vs harvest">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Console life cycle</p>
     <h2 class="h1 a r" style="left:120px;top:200px;width:900px;--d:250ms">Build vs harvest.</h2>
     <div class="dot a r" style="left:760px;top:640px;--d:1100ms"></div>
@@ -380,8 +450,7 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="mono a r" style="left:120px;top:900px;--d:900ms">Installed base over time · illustrative</p>
   </section>
 
-  <!-- 17 · -41% -->
-  <section class="slide" aria-roledescription="slide" aria-label="17: Switch 2 units down 41 percent">
+  <section class="slide" data-id="minus41" aria-roledescription="slide" aria-label="Switch 2 units down 41 percent">
     <p class="lab a r" style="left:120px;top:96px;--d:150ms">Switch 2 units, Jul–Sep 2026, year on year</p>
     <p class="num a r" style="left:110px;top:230px;color:var(--red-action);--d:250ms"><span data-count="41" data-pre="−" data-suf="%" data-dec="0">−41%</span></p>
     <p class="bl a r" style="left:120px;top:470px;width:820px;--d:450ms">But it compares with launch-year demand. Correlation, not clean evidence of the price effect.</p>
@@ -394,12 +463,37 @@ input[type=file]{font:400 20px var(--sans)}
     <p class="src a r" style="--d:700ms;width:900px">Nintendo results, 5 Nov 2026: 2.67m units in the quarter. Bars are relative.</p>
   </section>
 
-  <!-- 18 · The right call -->
-  <section class="slide" aria-roledescription="slide" aria-label="18: The right call">
+  <section class="slide" data-id="call" aria-roledescription="slide" aria-label="The right call">
     <p class="lab a r" style="left:0;right:0;top:250px;justify-content:center;--d:600ms">Our view</p>
-    <h2 class="disp a r c" style="left:120px;width:1680px;top:340px;--d:800ms">The right call<span id="endDot" style="opacity:0">.</span></h2>
+    <h2 class="disp a r c" style="left:120px;width:1680px;top:340px;--d:800ms">The right call<span class="endDot" style="opacity:0">.</span></h2>
     <p class="bl a r c" style="left:260px;width:1400px;top:560px;--d:1100ms">Next lever: software and bundles. Not a second hardware rise.</p>
-    <p class="mono a r c" style="left:0;right:0;top:720px;--d:1400ms">Thank you</p>
+  </section>
+
+  <!-- ===================== CHRISTIAN · STRATEGY ===================== -->
+  <section class="slide" data-id="strategy" aria-roledescription="slide" aria-label="Nintendo's strategy of raising prices">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">Strategic interaction</p>
+    <h2 class="h2 a r" style="left:120px;top:170px;width:1680px;--d:250ms">Nintendo’s strategy of raising prices</h2>
+    <div class="mx a r" style="left:300px;top:300px;width:320px;height:150px;--d:350ms">
+      <svg width="320" height="150" style="position:absolute;inset:0"><line x1="16" y1="12" x2="304" y2="138" stroke="var(--ink-3)" stroke-width="2"/></svg>
+      <span class="mono" style="position:absolute;right:18px;top:18px;color:var(--text)">Nintendo</span>
+      <span class="mono" style="position:absolute;left:18px;bottom:18px;color:var(--text)">Competition</span>
+    </div>
+    <div class="mx hd a r" style="left:640px;top:300px;width:440px;height:150px;--d:400ms">Prices raised</div>
+    <div class="mx hd a r ncol" style="left:1100px;top:300px;width:440px;height:150px;--d:450ms">Prices kept</div>
+    <div class="mx hd a r" style="left:300px;top:470px;width:320px;height:170px;--d:500ms">Prices raised</div>
+    <div class="mx hd a r crow" style="left:300px;top:660px;width:320px;height:170px;--d:550ms">Prices kept</div>
+    <div class="mx cell good a r" id="cellWin" style="left:640px;top:470px;width:440px;height:170px;--d:600ms">Keeping losses to a minimum – chance for extra profit</div>
+    <div class="mx cell a r ncol" style="left:1100px;top:470px;width:440px;height:170px;--d:650ms">Undercut by Nintendo</div>
+    <div class="mx cell a r crow" style="left:640px;top:660px;width:440px;height:170px;--d:700ms">Undercut by competition</div>
+    <div class="mx cell bad a r crow ncol" style="left:1100px;top:660px;width:440px;height:170px;--d:750ms">Loss making for everyone</div>
+    <p class="b a" data-step="1" style="left:120px;top:880px;width:1680px;--d:100ms">Sony and Microsoft raised their prices too.</p>
+    <p class="b a" data-step="2" style="left:120px;top:928px;width:1680px;--d:100ms"><b class="red">Best response:</b> Nintendo raises its price as well.</p>
+  </section>
+
+  <!-- ===================== CLOSE ===================== -->
+  <section class="slide" data-id="close" aria-roledescription="slide" aria-label="Thank you">
+    <p class="lab a r" style="left:0;right:0;top:300px;justify-content:center;--d:600ms">Managerial Economics · Group case</p>
+    <h2 class="disp a r c" style="left:120px;width:1680px;top:390px;--d:800ms">Thank you<span class="endDot" style="opacity:0">.</span></h2>
   </section>
 
   </div>
@@ -408,43 +502,32 @@ input[type=file]{font:400 20px var(--sans)}
   <p class="meta" id="chap" aria-hidden="true"></p>
   <p class="meta" id="count" aria-hidden="true"></p>
   <div id="tools">
-    <button type="button" id="bImg" title="Add the official game images">Images</button>
     <button type="button" id="bFs" title="Full screen (F)">Full screen</button>
     <button type="button" id="bHelp" title="Keys (?)" aria-label="Keyboard help">?</button>
   </div>
+  <div id="notes" aria-live="off"></div>
 
   <div class="ov" id="ovHelp" role="dialog" aria-modal="true" aria-label="Keyboard controls">
     <div class="panel">
       <h2>Keys</h2>
       <div class="keys">
         <kbd>→ · Space · PgDn</kbd><span>Next step, then next slide</span>
-        <kbd>← · Shift+Space</kbd><span>Back one step (rewinds, never jumps)</span>
+        <kbd>← · Shift+Space</kbd><span>Back one step</span>
         <kbd>↓ / ↑</kbd><span>Step within the slide only</span>
         <kbd>Home / End</kbd><span>First / last slide</span>
         <kbd>1–9 then Enter</kbd><span>Jump to a slide</span>
         <kbd>O</kbd><span>Overview of all slides</span>
+        <kbd>N</kbd><span>Speaker notes (where the deck has them)</span>
         <kbd>F</kbd><span>Full screen (or use the button)</span>
         <kbd>M</kbd><span>Reduced motion on or off</span>
         <kbd>B or .</kbd><span>Blank the screen</span>
         <kbd>Esc</kbd><span>Close this panel</span>
       </div>
-      <p style="margin-top:28px">Clicking works too: right two-thirds of the screen for next, left third for back.</p>
-      <button type="button" class="btn" data-close>Close</button>
+      <button type="button" class="btn" data-close style="margin-top:28px">Close</button>
     </div>
   </div>
   <div class="ov" id="ovOver" role="dialog" aria-modal="true" aria-label="Overview">
-    <div class="panel" style="width:1500px"><h2>Overview</h2><div class="grid-o" id="ovGrid"></div></div>
-  </div>
-  <div class="ov" id="ovImg" role="dialog" aria-modal="true" aria-label="Add official game images">
-    <div class="panel">
-      <h2>Add the official game images</h2>
-      <p>Run <b>scripts/fetch_assets.py</b> from the design kit, then choose or drop the downloaded images here. They’re matched by file name and used on slides 3 and 14. They stay in this browser and are not uploaded.</p>
-      <label class="drop" id="drop">Drop image files or a folder here, or <input type="file" id="fileIn" accept="image/*" multiple></label>
-      <div class="slots" id="slotList"></div>
-      <p style="margin-top:22px">Images © Nintendo · © Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc. For private or classroom use with credit.</p>
-      <button type="button" class="btn" data-close>Done</button>
-      <button type="button" class="btn" id="bClear">Remove images</button>
-    </div>
+    <div class="panel" style="width:1600px;max-height:980px"><h2>Overview</h2><div class="grid-o" id="ovGrid"></div></div>
   </div>
   <div id="blank" style="position:absolute;inset:0;z-index:9;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .3s"></div>
 </div>
@@ -458,7 +541,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const stage = $('#stage'), tp = $('#tp'), thh = $('#thh'), win = $('#window'), field = $('#field');
 const slidesEl = $$('.slide');
 
-/* ---------- motion engine (cubic-bezier tweens; design.md §11 tokens) ---------- */
+/* ---------- motion engine ---------- */
 function bez(x1, y1, x2, y2) {
   const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx, cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
   const sx = t => ((ax * t + bx) * t + cx) * t, sy = t => ((ay * t + by) * t + cy) * t, dx = t => (3 * ax * t + 2 * bx) * t + cx;
@@ -471,8 +554,8 @@ document.documentElement.classList.toggle('rm', RM);
 const active = new Set();
 function tween(dur, ease, update, done, delay = 0) {
   const tw = { finished: false };
+  if (RM) { dur = 1; delay = 0; }
   const t0 = performance.now() + delay;
-  if (RM) dur = Math.min(dur, 1), delay = 0;
   tw.finish = () => { if (tw.finished) return; tw.finished = true; active.delete(tw); update(1); done && done(); };
   const step = now => { if (tw.finished) return; const p = dur <= 0 ? 1 : Math.min(1, Math.max(0, (now - t0) / dur)); update(ease(p)); if (p >= 1) tw.finish(); else requestAnimationFrame(step); };
   active.add(tw); requestAnimationFrame(step);
@@ -482,7 +565,7 @@ function finishAll() { for (let g = 0; g < 8 && active.size; g++) [...active].fo
 const lerp = (a, b, t) => a + (b - a) * t;
 
 /* ---------- Thread ---------- */
-const TH = { pts: [[-20, 820], [460, 760], [960, 840], [1440, 760], [1700, 800], [1940, 790]], s: 0, e: 0, head: true };
+const TH = { pts: [[-20, 840], [460, 780], [960, 860], [1440, 780], [1700, 820], [1940, 810]], s: 0, e: 0, head: true };
 function pathD(p) {
   let d = `M${p[0][0]} ${p[0][1]}`;
   for (let i = 0; i < p.length - 1; i++) {
@@ -518,8 +601,14 @@ const headPt = () => { const L = tp.getTotalLength() || 1; return tp.getPointAtL
 
 /* ---------- Window ---------- */
 const W = { x: 960, y: 800, w: 0, h: 0, r: 32, o: 0 };
-let slotImgs = {};
 function drawWin() { Object.assign(win.style, { left: W.x + 'px', top: W.y + 'px', width: W.w + 'px', height: W.h + 'px', borderRadius: W.r + 'px', opacity: W.o }); }
+const imgs = $$('#window img'); let curImg = 0, curSrc = '';
+function setWinImg() {
+  if (curSrc) return; curSrc = HERO;
+  const next = imgs[1 - curImg]; next.src = HERO;
+  const swap = () => { next.classList.add('vis'); imgs[curImg].classList.remove('vis'); curImg = 1 - curImg; };
+  next.decode ? next.decode().then(swap, swap) : swap();
+}
 function winTo(cfg) {
   const from = { ...W };
   let to;
@@ -527,48 +616,50 @@ function winTo(cfg) {
   else to = { ...cfg, r: cfg.r ?? 32, o: 1 };
   if (cfg && from.o === 0) { const p = headPt(); Object.assign(from, { x: p.x, y: p.y, w: 0, h: 0 }); }
   tween(cfg ? 760 : 500, E.emph, t => { for (const k of ['x', 'y', 'w', 'h', 'r', 'o']) W[k] = lerp(from[k], to[k], t); drawWin(); });
-  if (cfg && cfg.img) setWinImg(cfg.img);
-}
-const imgs = $$('#window img'); let curImg = 0, curSrc = '';
-function srcFor(key) { return key === 'hero' ? HERO : (slotImgs[key] || HERO); }
-function setWinImg(key) {
-  const src = srcFor(key); if (src === curSrc) return; curSrc = src;
-  const next = imgs[1 - curImg]; next.src = src;
-  const swap = () => { next.classList.add('vis'); imgs[curImg].classList.remove('vis'); curImg = 1 - curImg; };
-  next.decode ? next.decode().then(swap, swap) : swap();
+  if (cfg) setWinImg();
 }
 
 /* ---------- Red field ---------- */
 let FH = 1080;
 function fieldTo(h) { const h0 = FH; tween(900, E.emph, t => { FH = lerp(h0, h, t); field.style.height = FH + 'px'; }); }
 
-/* ---------- slides config ---------- */
+/* ---------- slides ---------- */
 const P = (...a) => a;
-const S = [
-  { ch: 'Opening', theme: 'red', th: { p: P([-20, 820], [460, 760], [960, 840], [1440, 760], [1700, 800], [1940, 790]) } },
-  { ch: 'Context', theme: 'paper', th: { p: P([-20, 900], [300, 892], [600, 884], [860, 860], [960, 760], [1000, 690]) }, win: { x: 1000, y: 230, w: 800, h: 456, img: 'hero' } },
-  { ch: 'Context', theme: 'paper', steps: 2, th: { p: P([120, 820], [450, 820], [800, 820], [1150, 820], [1450, 820], [1800, 820]), e: .1 },
-    win: { x: 1180, y: 200, w: 620, h: 354, img: 'hero' }, stepThread: [.03, .68, .95], stepImg: ['hero', 'mario', 'hero'] },
-  { ch: 'Context', theme: 'paper', steps: 2, th: { p: P([120, 450], [400, 452], [700, 450], [880, 420], [980, 330], [1040, 310]) } },
-  { ch: 'Context', theme: 'paper', steps: 1, th: { p: P([1000, 610], [1160, 650], [1320, 690], [1480, 730], [1640, 770], [1800, 812]), e: 0, head: false }, stepThread: [0, 1] },
-  { ch: 'Cost shock', theme: 'night', th: { p: P([120, 900], [500, 900], [900, 898], [1300, 892], [1600, 880], [1800, 860]) }, enter: s => { setTimeout(() => $('#capDC', s).style.width = '62%', 30); }, leave: s => { $('#capDC', s).style.width = '30%'; } },
-  { ch: 'Cost shock', theme: 'night', th: { p: P([960, 820], [1200, 820], [1380, 815], [1490, 520], [1640, 455], [1800, 455]) } },
-  { ch: 'Cost shock', theme: 'night', th: { p: P([1240, 600], [1100, 560], [900, 520], [600, 510], [320, 508], [120, 508]) } },
-  { ch: 'Cost shock', theme: 'night', th: { p: P([120, 912], [400, 912], [700, 912], [1000, 912], [1150, 912], [1248, 912]) } },
-  { ch: 'Response', theme: 'paper', th: { p: P([980, 670], [1240, 670], [1380, 668], [1480, 600], [1600, 390], [1800, 380]) } },
-  { ch: 'Response', theme: 'paper', th: { p: P([120, 470], [330, 470], [470, 468], [560, 450], [760, 448], [1010, 448]) }, win: { x: 1180, y: 560, w: 620, h: 354, img: 'hero' } },
-  { ch: 'Response', theme: 'paper', steps: 3, th: { p: P([120, 250], [240, 250], [360, 250], [480, 250], [600, 250], [720, 250]), e: 0, head: false } },
-  { ch: 'Response', theme: 'paper', steps: 1, th: { p: P([120, 552], [220, 552], [320, 552], [420, 552], [520, 552], [600, 552]) }, enter: s => { setTimeout(() => $('#m31', s).style.width = '31%', 30); }, leave: s => { $('#m31', s).style.width = '0'; } },
-  { ch: 'Trade-offs', theme: 'paper', steps: 1, th: { p: P([640, 700], [690, 740], [745, 885], [1000, 885], [1250, 885], [1440, 885]), e: .12 },
-    win: { x: 120, y: 560, w: 520, h: 300, img: 'hero', r: 24 }, stepThread: [.12, 1] },
-  { ch: 'Trade-offs', theme: 'paper', th: { p: P([120, 860], [450, 860], [800, 860], [1150, 860], [1500, 860], [1800, 860]), head: false } },
-  { ch: 'Trade-offs', theme: 'paper', steps: 1, th: { p: P([140, 900], [420, 880], [760, 640], [1100, 360], [1420, 290], [1800, 280]) } },
-  { ch: 'Trade-offs', theme: 'paper', th: { p: P([1160, 280], [1280, 300], [1400, 340], [1500, 390], [1600, 440], [1680, 485]), head: true } },
-  { ch: 'Close', theme: 'red', th: { p: P([-20, 860], [420, 800], [900, 880], [1300, 800], [1500, 520], [1555, 512]) } },
-];
-S.forEach((c, i) => { c.steps = c.steps || 0; c.el = slidesEl[i]; c.title = slidesEl[i].getAttribute('aria-label').replace(/^\d+:\s*/, ''); });
-S[16].th.p = P([1280, 338], [1400, 330], [1470, 380], [1520, 470], [1580, 535], [1640, 548]);
-S[17].leaveField = true;
+const CFG = {
+  title:   { ch: 'Opening', theme: 'red', th: { p: P([-20, 840], [460, 780], [960, 860], [1440, 780], [1700, 820], [1940, 810]) } },
+  case:    { ch: 'Context', theme: 'paper', th: { p: P([-20, 900], [300, 892], [600, 884], [860, 860], [960, 760], [1000, 690]) }, win: { x: 1000, y: 230, w: 800, h: 456 } },
+  company: { ch: 'Context', theme: 'paper', steps: 2, th: { p: P([120, 820], [450, 820], [800, 820], [1150, 820], [1450, 820], [1800, 820]) }, win: { x: 1180, y: 200, w: 620, h: 354 }, stepThread: [.03, .68, .95] },
+  market:  { ch: 'Context', theme: 'paper', steps: 2, th: { p: P([120, 450], [400, 452], [700, 450], [880, 420], [980, 330], [1040, 310]) } },
+  fin:     { ch: 'Context', theme: 'paper', steps: 1, th: { p: P([1000, 610], [1160, 650], [1320, 690], [1480, 730], [1640, 770], [1800, 812]), head: false }, stepThread: [0, 1] },
+  japan:   { ch: 'Japan demand', theme: 'paper', steps: 2, th: { p: P([120, 781], [344, 781], [568, 781], [792, 781], [1016, 781], [1240, 781]) } },
+  tariff:  { ch: 'Business model', theme: 'paper', steps: 2, th: { p: P([1040, 800], [1184, 720], [1328, 640], [1472, 560], [1616, 480], [1760, 400]) }, stepThread: [0, 1, 1] },
+  memOpen: { ch: 'Cost of memory', theme: 'night', th: { p: P([-20, 820], [400, 800], [800, 830], [1200, 790], [1600, 810], [1940, 800]) } },
+  ai:      { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 900], [500, 900], [900, 898], [1300, 892], [1600, 880], [1800, 860]) }, enter: s => setTimeout(() => $('#capDC', s).style.width = '62%', 30), leave: s => $('#capDC', s).style.width = '30%' },
+  dram:    { ch: 'Cost of memory', theme: 'night', th: { p: P([960, 820], [1200, 820], [1380, 815], [1490, 520], [1640, 455], [1800, 455]) } },
+  usd162:  { ch: 'Cost of memory', theme: 'night', th: { p: P([1240, 600], [1100, 560], [900, 520], [600, 510], [320, 508], [120, 508]) } },
+  oneIn5:  { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 912], [400, 912], [700, 912], [1000, 912], [1150, 912], [1248, 912]) } },
+  absorb:  { ch: 'Cost of memory', theme: 'paper', th: { p: P([980, 670], [1240, 670], [1380, 668], [1480, 600], [1600, 390], [1800, 380]) } },
+  passOn:  { ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 470], [330, 470], [470, 468], [560, 450], [760, 448], [1010, 448]) }, win: { x: 1180, y: 560, w: 620, h: 354 } },
+  diagram: { ch: 'Cost of memory', theme: 'paper', steps: 3, th: { p: P([120, 250], [240, 250], [360, 250], [480, 250], [600, 250], [720, 250]), e: 0, head: false } },
+  passThrough: { ch: 'Cost of memory', theme: 'paper', steps: 1, th: { p: P([120, 552], [220, 552], [320, 552], [420, 552], [520, 552], [600, 552]) }, enter: s => setTimeout(() => $('#m31', s).style.width = '31%', 30), leave: s => $('#m31', s).style.width = '0' },
+  platform:{ ch: 'Cost of memory', theme: 'paper', steps: 1, th: { p: P([640, 700], [690, 740], [745, 885], [1000, 885], [1250, 885], [1440, 885]) }, win: { x: 120, y: 560, w: 520, h: 300, r: 24 }, stepThread: [.12, 1] },
+  sameShock:{ ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 860], [450, 860], [800, 860], [1150, 860], [1500, 860], [1800, 860]), head: false } },
+  build:   { ch: 'Cost of memory', theme: 'paper', steps: 1, th: { p: P([140, 900], [420, 880], [760, 640], [1100, 360], [1420, 290], [1800, 280]) } },
+  minus41: { ch: 'Cost of memory', theme: 'paper', th: { p: P([1280, 338], [1400, 330], [1470, 380], [1520, 470], [1580, 535], [1640, 548]) } },
+  call:    { ch: 'Cost of memory', theme: 'paper', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
+  strategy:{ ch: 'Strategy', theme: 'paper', steps: 2, th: { p: P([640, 272], [800, 272], [960, 272], [1070, 290], [1090, 380], [1090, 450]) }, stepThread: [0, 0, 1] },
+  close:   { ch: 'Close', theme: 'red', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
+};
+const NOTES = {
+  case: "Hi everyone. Today, our group will talk about Nintendo's decision to raise Switch 2 prices in 2026. First, let me give you some background on Nintendo.",
+  company: "Nintendo started in 1889 as a playing card company. It later moved into video games and became famous for the Switch and games like Mario and Zelda.",
+  market: "The global market for console games and services was nearly forty-five billion dollars in 2025. Nintendo's main competitors are Sony's PlayStation and Microsoft's Xbox. PlayStation targets serious gamers who want the best graphics, and Xbox targets players who use Game Pass on PC and console. Nintendo is different: it targets families and casual players, with fun games and a Switch you can play on a TV or as a handheld.",
+  fin: "In the year ending March 2026, the Switch 2 helped Nintendo almost double its revenue, to about 14.5 billion dollars. Operating profit was about 2.3 billion dollars. However, its operating margin fell from about 24 percent to under 16 percent.\n\nNext, Josh will explain the cost pressures behind Nintendo's pricing decision.",
+  japan: "In June 2025, Nintendo launched the Switch 2 at $449.99. It became the fastest-selling console in the company’s history, selling almost 20 million units by March 2026. But the cost of making it was rising fast. The boom in AI data centres created huge demand for memory chips, and every Switch 2 depends on them. Add US tariffs, and Nintendo expected around 640 million dollars in extra costs this financial year. That left Nintendo with a classic pricing dilemma. It could absorb the costs and accept lower profits, or pass them on to customers and risk losing price-sensitive buyers. In May 2026, Nintendo chose to raise prices. The Switch 2 went up 20% in Japan from 25 May, and 11% in the United States, to $499.99, from 1 September, with smaller rises in Europe, Canada and the UK. Even then, its president admitted the new price did not cover all the extra costs.\n\nSo how did buyers react? Japan gives the clearest answer, because prices rose there first. Before the announcement, Nintendo was selling about 47,000 consoles a week. Once buyers knew the price was going up, they rushed in, and sales jumped to more than 200,000 a week. Then, in the first week at the new price, sales fell to under 32,000. That is a third below where they started. Across all markets, sales slowed. Between July and September, Switch 2 sales fell 41% on a year earlier, and Nintendo now expects 16.5 million sales this year, down from almost 20 million. Nintendo has ruled out further price rises and is counting on new games to win buyers back. The question for us is whether raising the price was the right call.",
+  tariff: "Nintendo’s model resembles a two-part tariff: a one-time console purchase provides access, followed by optional repeat game purchases. This is an analogy rather than a textbook two-part tariff. The pricing question is whether higher hardware margins outweigh reduced adoption and future software profits.",
+};
+const S = slidesEl.map(el => { const c = { ...CFG[el.dataset.id] }; c.id = el.dataset.id; c.el = el; c.steps = c.steps || 0; c.title = el.getAttribute('aria-label'); return c; });
+const byId = id => S.find(c => c.id === id);
 
 /* ---------- per-slide state ---------- */
 function countUp(el) {
@@ -578,16 +669,6 @@ function countUp(el) {
   el.textContent = fmt(from);
   tween(1000, E.emph, t => el.textContent = fmt(lerp(from, to, t)), null, 260);
 }
-function applyStep(c, n, fromGo) {
-  const el = c.el;
-  $$('[data-step]', el).forEach(x => x.classList.toggle('shown', +x.dataset.step <= n));
-  for (let k = 1; k <= 3; k++) el.classList.toggle('s' + k, k <= n);
-  if (c.stepThread && !fromGo) { const e0 = TH.e, e1 = c.stepThread[n]; TH.head = !(c === S[4] && n === 0); tween(700, E.emph, t => { TH.e = lerp(e0, e1, t); drawThread(); }); }
-  if (c.stepImg) setWinImg(c.stepImg[n]);
-  if (c === S[11]) diagStep(n);
-  if (c === S[12]) { $('#m50').style.width = n >= 1 ? '50%' : '0'; }
-  $$('[data-step] [data-count]', el).forEach(x => { if (+x.closest('[data-step]').dataset.step === n && n > 0 && x.dataset.done !== String(n)) { x.dataset.done = n; countUp(x); } });
-}
 function diagStep(n) {
   const d = $('#diag');
   $('.mcg', d).style.transform = n >= 1 ? 'translateY(-240.9px)' : 'none';
@@ -596,48 +677,65 @@ function diagStep(n) {
   $('.diag2', d).style.opacity = n >= 2 ? 1 : 0;
   $('.diag3', d).style.opacity = n >= 3 ? 1 : 0;
 }
+function applyStep(c, n, fromGo) {
+  const el = c.el;
+  $$('[data-step]', el).forEach(x => x.classList.toggle('shown', +x.dataset.step <= n));
+  for (let k = 1; k <= 3; k++) el.classList.toggle('s' + k, k <= n);
+  if (c.stepThread && !fromGo) { const e0 = TH.e, e1 = c.stepThread[n]; tween(700, E.emph, t => { TH.e = lerp(e0, e1, t); drawThread(); }); }
+  if (c.id === 'diagram') diagStep(n);
+  if (c.id === 'passThrough') $('#m50').style.width = n >= 1 ? '50%' : '0';
+  $$('[data-step] [data-count]', el).forEach(x => { const st = +x.closest('[data-step]').dataset.step; if (st === n && n > 0 && x.dataset.done !== String(n)) { x.dataset.done = n; countUp(x); } });
+  if (c.id === 'japan' && n >= 2) $$('[data-step="2"] [data-count]', el).forEach(x => { if (!x.dataset.done) { x.dataset.done = 2; countUp(x); } });
+}
+function endThread(c) {
+  const d = $('.endDot', c.el).getBoundingClientRect(), r = stage.getBoundingClientRect(), k = r.width / 1920;
+  const x = (d.left + d.width / 2 - r.left) / k, y = (d.bottom - r.top) / k - 0.5 * d.height / k;
+  c.th.p = P([1940, 300], [1820, 330], [1680, 380], [x + 120, y - 60], [x + 40, y - 15], [x, y]);
+}
 
 /* ---------- deck controller ---------- */
 let I = -1, N = 0;
 const live = $('#live');
 function setTheme(c) {
   stage.dataset.theme = c.theme;
-  const bg = c.theme === 'night' ? '#12152A' : c.theme === 'red' ? '#E60012' : '#F5F6F7';
-  document.body.style.setProperty('--bgc', bg);
+  document.body.style.setProperty('--bgc', c.theme === 'night' ? '#12152A' : c.theme === 'red' ? '#E60012' : '#F5F6F7');
 }
 function go(i, n = 0, instant = false) {
   finishAll();
   i = Math.max(0, Math.min(S.length - 1, i)); n = Math.max(0, Math.min(S[i].steps, n));
   const prev = S[I], c = S[i];
   if (i !== I) {
-    if (prev) { prev.el.classList.remove('on'); $$('[data-step]', prev.el).forEach(x => x.classList.remove('shown')); $$('[data-done]', prev.el).forEach(x => delete x.dataset.done); prev.leave && prev.leave(prev.el); prev.el.inert = true; }
+    if (prev) {
+      prev.el.classList.remove('on', 's1', 's2', 's3');
+      $$('[data-step]', prev.el).forEach(x => x.classList.remove('shown'));
+      $$('[data-done]', prev.el).forEach(x => delete x.dataset.done);
+      $$('.endDot', prev.el).forEach(x => { x.style.transition = 'none'; x.style.opacity = 0; });
+      prev.leave && prev.leave(prev.el); prev.el.inert = true;
+    }
     c.el.inert = false;
-    const chapterChange = !prev || prev.ch !== c.ch;
     setTheme(c);
     fieldTo(c.theme === 'red' ? 1080 : 0);
-    if (i === 17) endThread();
-    threadTo(c.stepThread ? { ...c.th, e: c.stepThread[n] } : c.th, chapterChange ? 'redraw' : 'morph');
+    if (c.endDot) endThread(c);
+    threadTo(c.stepThread ? { ...c.th, e: c.stepThread[n] } : c.th, !prev || prev.ch !== c.ch ? 'redraw' : 'morph');
     winTo(c.win || null);
-    requestAnimationFrame(() => { c.el.classList.add('on'); applyStep(c, n, true); $$('.r [data-count], .r[data-count]', c.el).forEach(countUp); c.enter && c.enter(c.el); if (c === S[11]) diagStep(n); });
+    requestAnimationFrame(() => {
+      c.el.classList.add('on'); applyStep(c, n, true);
+      $$('.r [data-count], .r[data-count]', c.el).forEach(countUp);
+      c.enter && c.enter(c.el);
+      if (c.id === 'diagram') diagStep(n);
+    });
+    if (c.endDot) { const dot = $('.endDot', c.el); tween(10, E.std, () => {}, () => { dot.style.transition = 'opacity .3s'; dot.style.opacity = 1; }, 1700); }
     live.textContent = `Slide ${i + 1} of ${S.length}: ${c.title}`;
-    if (i === 17) { const dot = $('#endDot'); dot.style.opacity = 0; tween(10, E.std, () => {}, () => { dot.style.transition = 'opacity .3s'; dot.style.opacity = 1; }, 1700); }
-    if (i > 0) $('#hint').style.opacity = 0;
   } else applyStep(c, n);
   I = i; N = n;
   if (instant) finishAll();
-  progress();
+  progress(); renderNotes();
   try { history.replaceState(null, '', '#s' + (i + 1) + (n ? '-' + n : '')); } catch (e) {}
 }
-const next = () => N < S[I].steps ? go(I, N + 1) : I < S.length - 1 ? go(I + 1, 0) : nudge();
+const next = () => N < S[I].steps ? go(I, N + 1) : I < S.length - 1 ? go(I + 1, 0) : null;
 const prev = () => N > 0 ? go(I, N - 1) : I > 0 && go(I - 1, S[I - 1].steps);
 const stepNext = () => N < S[I].steps && go(I, N + 1);
 const stepPrev = () => N > 0 && go(I, N - 1);
-function endThread() {
-  const d = $('#endDot').getBoundingClientRect(), r = stage.getBoundingClientRect(), k = r.width / 1920;
-  const x = (d.left + d.width / 2 - r.left) / k, y = (d.bottom - r.top) / k - 40;
-  S[17].th.p = P([1940, 300], [1820, 330], [1680, 380], [x + 120, y - 60], [x + 40, y - 15], [x, y]);
-}
-function nudge() { const el = $('#endDot'); el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(6px)' }, { transform: 'translateX(0)' }], { duration: 300 }); }
 
 /* ---------- progress ---------- */
 const chapters = [...new Set(S.map(c => c.ch))];
@@ -656,13 +754,24 @@ let idleT;
 function wake() { stage.classList.remove('idle'); clearTimeout(idleT); idleT = setTimeout(() => stage.classList.add('idle'), 2500); }
 addEventListener('mousemove', wake);
 
+/* ---------- notes ---------- */
+let notesOn = false;
+function renderNotes() {
+  const t = NOTES[S[I].id];
+  const el = $('#notes');
+  el.innerHTML = '';
+  const h = document.createElement('b'); h.textContent = `Notes · ${S[I].title}`; el.appendChild(h);
+  el.appendChild(document.createTextNode(t || 'No speaker notes for this slide.'));
+  el.classList.toggle('open', notesOn);
+}
+
 /* ---------- overlays ---------- */
 let openOv = null;
 function ov(id, open) {
   const el = $('#' + id);
   if (open === undefined) open = !el.classList.contains('open');
   $$('.ov').forEach(o => o.classList.remove('open')); openOv = null;
-  if (open) { el.classList.add('open'); openOv = el; (el.querySelector('button, input') || el).focus(); }
+  if (open) { el.classList.add('open'); openOv = el; (el.querySelector('button') || el).focus(); }
   else $('#deck').focus();
 }
 $$('[data-close]').forEach(b => b.addEventListener('click', () => ov(b.closest('.ov').id, false)));
@@ -671,15 +780,12 @@ $('#ovGrid').innerHTML = S.map((c, k) => `<button type="button" data-go="${k}"><
 $('#ovGrid').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { ov('ovOver', false); go(+b.dataset.go); } });
 function overview() { $$('#ovGrid button').forEach((b, k) => b.classList.toggle('cur', k === I)); ov('ovOver'); }
 $('#bHelp').onclick = e => { e.stopPropagation(); ov('ovHelp'); };
-$('#bImg').onclick = e => { e.stopPropagation(); ov('ovImg'); };
-function fullscreen() {
-  try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); } catch (e) {}
-}
+function fullscreen() { try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); } catch (e) {} }
 $('#bFs').onclick = e => { e.stopPropagation(); fullscreen(); };
 let blanked = false;
 function blank(on = !blanked) { blanked = on; $('#blank').style.opacity = on ? 1 : 0; }
 
-/* ---------- keyboard (design.md §13) ---------- */
+/* ---------- keyboard ---------- */
 let lastKey = 0, digits = '', digitT;
 addEventListener('keydown', e => {
   if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -697,73 +803,33 @@ addEventListener('keydown', e => {
     case 'Home': return act(() => go(0, 0));
     case 'End': return act(() => go(S.length - 1, S[S.length - 1].steps));
     case 'f': case 'F': return act(fullscreen);
+    case 'n': case 'N': return act(() => { notesOn = !notesOn; renderNotes(); });
     case 'm': case 'M': return act(() => { RM = !RM; document.documentElement.classList.toggle('rm', RM); try { localStorage.setItem('deck-rm', RM ? '1' : '0'); } catch (er) {} live.textContent = RM ? 'Reduced motion on' : 'Reduced motion off'; });
     case '?': return act(() => ov('ovHelp'));
     case 'o': case 'O': return act(overview);
     case 'b': case 'B': case '.': return act(() => blank());
+    case 'Escape': if (notesOn) return act(() => { notesOn = false; renderNotes(); }); return;
     case 'Enter': if (digits) return act(() => { const t = +digits - 1; digits = ''; go(t); }); return;
     default: if (/^\d$/.test(k)) { digits += k; clearTimeout(digitT); digitT = setTimeout(() => digits = '', 1200); }
   }
 });
 stage.addEventListener('click', e => {
-  if (openOv || e.target.closest('button, input, label, #rail')) return;
+  if (openOv || e.target.closest('button, #rail, #notes')) return;
   if (blanked) return blank(false);
   const r = stage.getBoundingClientRect();
   (e.clientX - r.left) / r.width < 1 / 3 ? prev() : next();
 });
 
-/* ---------- optional official images (from the design kit's fetch script) ---------- */
-const SLOTS = {
-  mario: { label: 'Super Mario Odyssey', want: 'odyssey-screenshot-01', any: 'odyssey', color: '#3D9BE9' },
-  zelda: { label: 'Breath of the Wild', want: 'botw-screenshot-09', any: 'botw', color: '#2E9AA8' },
-  pokemon: { label: 'Pokémon Legends: Z-A', want: 'za-screenshot-01', any: 'za-', color: '#5B4BDB' },
-};
-function renderSlots() {
-  $$('[data-slot]').forEach(card => {
-    const k = card.dataset.slot, src = slotImgs[k];
-    card.innerHTML = src ? `<img alt="${SLOTS[k].label}" src="${src}">` : `<div style="position:absolute;inset:0;background:${SLOTS[k].color}"></div><div class="ph">Game</div>`;
-  });
-  $('#slotList').innerHTML = Object.entries(SLOTS).map(([k, s]) => `<div class="${slotImgs[k] ? 'ok' : ''}">${s.label}<br>${slotImgs[k] ? '✓ loaded' : s.want + '.*'}</div>`).join('');
-  const any = Object.keys(slotImgs).length;
-  $$('.credit').forEach(c => { c.textContent = any ? ' Game images © Nintendo · © Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.' : ''; if (c.tagName === 'P') c.style.display = any ? '' : 'none'; });
-  if (c3()) setWinImg(S[I].stepImg[N]);
-}
-const c3 = () => S[I] && S[I].stepImg;
-function takeFiles(files) {
-  const list = [...files].filter(f => f.type.startsWith('image/'));
-  for (const [k, s] of Object.entries(SLOTS)) {
-    const f = list.find(f => f.name.startsWith(s.want)) || list.find(f => f.name.startsWith(s.any) && /screenshot|wallpaper|keyvisual|illustration/.test(f.name));
-    if (f) { slotImgs[k] = URL.createObjectURL(f); store(k, f); }
-  }
-  renderSlots();
-}
-$('#fileIn').addEventListener('change', e => takeFiles(e.target.files));
-const drop = $('#drop');
-drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); });
-drop.addEventListener('dragleave', () => drop.classList.remove('over'));
-drop.addEventListener('drop', async e => {
-  e.preventDefault(); drop.classList.remove('over');
-  const out = [], walk = async en => { if (en.isFile) await new Promise(r => en.file(f => { out.push(f); r(); }, r)); else if (en.isDirectory) { const rd = en.createReader(); const ents = await new Promise(r => rd.readEntries(r, () => r([]))); for (const x of ents) await walk(x); } };
-  const items = [...(e.dataTransfer.items || [])].map(it => it.webkitGetAsEntry && it.webkitGetAsEntry()).filter(Boolean);
-  if (items.length) { for (const it of items) await walk(it); takeFiles(out); } else takeFiles(e.dataTransfer.files);
-});
-let db = null;
-try { const rq = indexedDB.open('deck-assets', 1); rq.onupgradeneeded = () => rq.result.createObjectStore('img'); rq.onsuccess = () => { db = rq.result; load(); }; } catch (e) {}
-function store(k, f) { try { db && db.transaction('img', 'readwrite').objectStore('img').put(f, k); } catch (e) {} }
-function load() { try { const tx = db.transaction('img').objectStore('img'); for (const k of Object.keys(SLOTS)) { const r = tx.get(k); r.onsuccess = () => { if (r.result) { slotImgs[k] = URL.createObjectURL(r.result); renderSlots(); } }; } } catch (e) {} }
-$('#bClear').onclick = () => { slotImgs = {}; try { db && db.transaction('img', 'readwrite').objectStore('img').clear(); } catch (e) {} renderSlots(); };
-
-/* ---------- stage scaling + boot ---------- */
+/* ---------- boot ---------- */
 function fit() { const s = Math.min(innerWidth / 1920, innerHeight / 1080); stage.style.transform = `translate(-50%,-50%) scale(${s})`; }
 addEventListener('resize', fit); fit();
 slidesEl.forEach(s => s.inert = true);
-renderSlots();
 drawThread(); drawWin();
 const m = /^#s(\d+)(?:-(\d+))?$/.exec(location.hash);
-const start = () => { if (m) go(+m[1] - 1, +(m[2] || 0), true); else { go(0); } $('#deck').focus(); };
+const start = () => { if (m) go(+m[1] - 1, +(m[2] || 0), true); else go(0); $('#deck').focus(); };
 (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]) : Promise.resolve()).then(() => setTimeout(start, 200));
 addEventListener('hashchange', () => { const h = /^#s(\d+)(?:-(\d+))?$/.exec(location.hash); if (h && (+h[1] - 1 !== I || +(h[2] || 0) !== N)) go(+h[1] - 1, +(h[2] || 0)); });
-window.__deck = { go, get state() { return [I, N]; }, finishAll };
+window.__deck = { go, get state() { return [I, N]; }, get count() { return S.length; }, steps: () => S.map(c => c.steps) };
 }
 </script>
 </body>
