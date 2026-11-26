@@ -130,21 +130,25 @@ input[type=file]{font:400 20px var(--sans)}
 .mx.hd{background:transparent;color:var(--text);font-weight:700}
 .mx.cell{background:#fff;border:2px solid var(--line);color:var(--ink-2);font-weight:400}
 .mx.cell.bad{color:var(--ink-3)}
-.mx.cell.good{background:#E3F3DC;border-color:#8CC47A;color:var(--ink)}
-.mx.cell.und{background:#E4EEF8;border-color:#8DB2DA;color:var(--ink)}
-.mx.cell.bad{background:#FBE5E5;border-color:#E9A0A0;color:var(--ink)}
+.mx.cell.good{background:rgba(110,190,90,.22);border-color:#6FBF5A;color:var(--text)}
+.mx.cell.und{background:rgba(90,150,220,.2);border-color:#5E96D6;color:var(--text)}
+.mx.cell.bad{background:rgba(250,57,49,.18);border-color:#E06666;color:var(--text)}
 .mxs .r{transform:none!important}
 .mxs.v2.on .crow,.mxs.v3.on .crow,.mxs.v3.on .ncol{opacity:.32}
-.mxs.v3.on .win{border-color:var(--red-brand);border-width:4px;font-weight:600}
+.mxs.v3.on .win{border-color:var(--red-action);border-width:4px;font-weight:600}
 .gcard{position:absolute;border-radius:24px;background:#fff;border:2px solid var(--line);box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:flex-end;padding:20px;font:500 18px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
 #notes{position:absolute;left:0;right:0;bottom:0;z-index:8;background:rgba(17,19,21,.92);color:#fff;font:400 26px/1.5 var(--sans);padding:36px 120px 48px;max-height:460px;overflow:auto;transform:translateY(105%);transition:transform .35s var(--ease-standard);white-space:pre-line}
 #notes.open{transform:none}
 #notes b{display:block;font:500 18px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#9EA3C0;margin-bottom:14px}
+
+/* all-dark deck: flip ink/line tokens on the night stage */
+#stage[data-theme=night]{--ink:#FFFFFF;--ink-2:#C9CCE0;--ink-3:#9EA3C0;--line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.34)}
+#field{height:0}
 </style>
 </head>
 <body>
 <main id="deck" tabindex="-1" aria-roledescription="presentation" aria-label="Raising the price of Switch 2">
-<div id="stage" data-theme="red">
+<div id="stage" data-theme="night">
   <div id="field"></div>
   <div id="window" aria-hidden="true"><img alt=""><img alt=""></div>
   <svg id="th" viewBox="0 0 1920 1080" aria-hidden="true"><path id="tp" d=""/><circle id="thh" r="7"/></svg>
@@ -347,10 +351,10 @@ input[type=file]{font:400 20px var(--sans)}
           <text x="306" y="170">Textbook</text>
         </g>
         <g class="diag3" style="transition:opacity .4s">
-          <line x1="80" y1="228.2" x2="386.3" y2="228.2" stroke="var(--red-brand)" stroke-width="4"/>
-          <circle cx="386.3" cy="228.2" r="10" fill="var(--red-brand)"/>
-          <text x="70" y="234" text-anchor="end" fill="var(--red-brand)" font-weight="500">$499.99</text>
-          <text x="404" y="212" fill="var(--red-brand)" font-weight="500">Nintendo</text>
+          <line x1="80" y1="228.2" x2="386.3" y2="228.2" stroke="var(--red-action)" stroke-width="4"/>
+          <circle cx="386.3" cy="228.2" r="10" fill="var(--red-action)"/>
+          <text x="70" y="234" text-anchor="end" fill="var(--red-action)" font-weight="500">$499.99</text>
+          <text x="404" y="212" fill="var(--red-action)" font-weight="500">Nintendo</text>
         </g>
       </g>
     </svg>
@@ -408,6 +412,43 @@ input[type=file]{font:400 20px var(--sans)}
   </section>
 
   <!-- ===================== CHRISTIAN · STRATEGY ===================== -->
+  <section class="slide" data-id="elastic" aria-roledescription="slide" aria-label="The price rise cut sales sharply: demand is elastic">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">Price elasticity · Sanyogita</p>
+    <h2 class="h2 a r" style="left:120px;top:160px;width:1680px;--d:250ms">The price rise cut sales sharply: demand is elastic</h2>
+    <svg class="a r" style="left:0;top:0;width:1920px;height:1080px;pointer-events:none;--d:350ms" viewBox="0 0 1920 1080" aria-label="Illustrative demand curve: a price rise from $449 to $499 gains a small revenue area and loses a larger one">
+      <g font-family="Fira Sans, system-ui, sans-serif" font-size="22" fill="var(--ink-3)">
+        <rect x="200" y="552.5" width="180" height="67.5" fill="rgba(250,57,49,.28)" stroke="var(--red-action)" stroke-width="2" stroke-dasharray="6 6"/>
+        <rect x="380" y="620" width="180" height="220" fill="rgba(255,255,255,.12)" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="6 6"/>
+        <text x="214" y="594" fill="var(--text)" font-weight="600" font-size="20">Revenue gained</text>
+        <text x="470" y="740" text-anchor="middle" fill="var(--text)" font-weight="600" font-size="20">Revenue lost</text>
+        <line x1="200" y1="840" x2="900" y2="840" stroke="var(--ink)" stroke-width="2.5"/>
+        <line x1="200" y1="840" x2="200" y2="330" stroke="var(--ink)" stroke-width="2.5"/>
+        <text x="210" y="352" fill="var(--ink-2)">Price</text>
+        <text x="900" y="874" text-anchor="end" fill="var(--ink-2)">Consoles sold</text>
+        <text x="188" y="560" text-anchor="end" fill="var(--ink)">$499</text>
+        <text x="188" y="628" text-anchor="end" fill="var(--ink)">$449</text>
+        <text x="886" y="732" fill="var(--red-action)" font-weight="700">D</text>
+      </g>
+    </svg>
+    <div class="a r" style="left:380px;top:552.5px;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--red-action);--d:1100ms"></div>
+    <div class="a r" style="left:560px;top:620px;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--text);--d:1100ms"></div>
+    <div class="a r" style="left:1040px;top:330px;width:760px;--d:600ms"><p class="h3 red" style="font-size:36px">Elastic: |E| &gt; 1</p><p class="b">Buyers cut back more than the price rose, so revenue lost outweighs revenue gained.</p></div>
+    <div class="a" data-step="1" style="left:1040px;top:520px;width:760px"><p class="h3" style="font-size:36px">Why so elastic?</p><p class="b">$500 is a big spend for families. Rivals offer GTA 6. Year 2 of the console: research finds buyers most price-sensitive early.</p></div>
+    <div class="a" data-step="2" style="left:1040px;top:750px;width:760px"><p class="h3" style="font-size:36px">Nintendo admits it</p><p class="b">President Furukawa: the rise “raises the barrier for entry” for buyers.</p></div>
+    <p class="src a r" style="top:1000px;width:1500px;--d:700ms">Diagram illustrative. Sources: Nintendo investor Q&amp;A, 8 May 2026; Clements &amp; Ohashi (2005); Rockstar (GTA 6 platforms)</p>
+  </section>
+
+  <section class="slide" data-id="evidence" aria-roledescription="slide" aria-label="Sales fell hard. No second rise.">
+    <p class="lab a r" style="left:120px;top:96px;--d:150ms">The evidence · Jul–Sep 2026 vs a year earlier</p>
+    <h2 class="h2 a r" style="left:120px;top:160px;width:1680px;--d:250ms">Sales fell hard. No second rise.</h2>
+    <div class="a r" style="left:120px;top:290px;width:520px;--d:400ms"><p class="num m red"><span data-count="65" data-pre="−" data-suf="%" data-dec="0">−65%</span></p><p class="h3" style="font-size:36px;margin-top:10px">Japan</p><p class="b">First full quarter at the new price (+20%)</p></div>
+    <div class="a" data-step="1" style="left:700px;top:290px;width:520px"><p class="num m red"><span data-count="41" data-pre="−" data-suf="%" data-dec="0">−41%</span></p><p class="h3" style="font-size:36px;margin-top:10px">Worldwide</p><p class="b">2.67m consoles, against 4.54m a year earlier</p></div>
+    <div class="a" data-step="2" style="left:1280px;top:290px;width:520px"><p class="num m">0</p><p class="h3" style="font-size:36px;margin-top:10px">More rises</p><p class="b">Nintendo is “not considering” another price rise</p></div>
+    <p class="bl a" data-step="3" style="left:120px;top:700px;width:1680px;font-size:30px">Japan fell 31 points more than the Americas (old price until 1 Sep) → |E| ≈ 31% ÷ 20% ≈ <b style="color:var(--text)">1.5, elastic</b>. Close to research on young consoles (≈1.9).</p>
+    <p class="bl a" data-step="3" style="left:120px;top:820px;width:1680px;font-size:30px;color:var(--text);font-weight:600;--d:150ms">Elastic ≠ wrong: costs rose, so the profit-maximising price rose. Elastic demand meant passing on <span class="red">only part of the cost</span>, and stopping at one rise. That is what Nintendo did.</p>
+    <p class="src a r" style="top:1000px;width:1600px;--d:700ms">Sources: Nintendo results, Aug &amp; Nov 2026; Nintendo Q&amp;A, 8 May 2026; Nov 2026 briefing via Reuters; Clements &amp; Ohashi (2005). Rough estimate.</p>
+  </section>
+
   <section class="slide mxs " data-id="strategy1" aria-roledescription="slide" aria-label="Strategy matrix">
     <h2 class="h2 a r" style="left:120px;top:150px;width:1680px;--d:250ms">Nintendo’s strategy of raising prices</h2>
     <div class="mx a r" style="left:300px;top:300px;width:320px;height:150px;--d:400ms">
@@ -497,7 +538,7 @@ input[type=file]{font:400 20px var(--sans)}
   <div class="ov" id="ovOver" role="dialog" aria-modal="true" aria-label="Overview">
     <div class="panel" style="width:1600px;max-height:980px"><h2>Overview</h2><div class="grid-o" id="ovGrid"></div></div>
   </div>
-  <div id="blank" style="position:absolute;inset:0;z-index:9;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .3s"></div>
+  <div id="blank" style="position:absolute;inset:0;z-index:9;background:var(--night);opacity:0;pointer-events:none;transition:opacity .3s"></div>
 </div>
 <div id="live" class="sr" aria-live="polite"></div>
 </main>
@@ -588,37 +629,39 @@ function winTo(cfg) {
 }
 
 /* ---------- Red field ---------- */
-let FH = 1080;
+let FH = 0;
 function fieldTo(h) { const h0 = FH; tween(900, E.emph, t => { FH = lerp(h0, h, t); field.style.height = FH + 'px'; }); }
 
 /* ---------- slides ---------- */
 const P = (...a) => a;
 const CFG = {
-  title:   { ch: 'Opening', theme: 'red', th: { p: P([-20, 840], [460, 780], [960, 860], [1440, 780], [1700, 820], [1940, 810]) } },
-  case:    { ch: 'Context', theme: 'paper', th: { p: P([-20, 900], [300, 892], [600, 884], [860, 860], [960, 760], [1000, 690]) }, win: { x: 1000, y: 230, w: 800, h: 456 } },
-  company: { ch: 'Context', theme: 'paper', steps: 1, th: { p: P([120, 620], [300, 620], [480, 620], [660, 620], [840, 620], [1000, 620]) }, win: { x: 1180, y: 200, w: 620, h: 354 } },
-  market:  { ch: 'Context', theme: 'paper', steps: 2, th: { p: P([120, 450], [300, 450], [480, 450], [660, 450], [840, 450], [960, 450]) } },
-  fin:     { ch: 'Context', theme: 'paper', steps: 1, th: { p: P([120, 760], [300, 760], [480, 760], [660, 760], [840, 760], [960, 760]), head: false }, stepThread: [0, 1] },
-  japan:   { ch: 'Japan demand', theme: 'paper', steps: 2, th: { p: P([120, 781], [344, 781], [568, 781], [792, 781], [1016, 781], [1240, 781]) } },
-  tariff:  { ch: 'Business model', theme: 'paper', steps: 2, th: { p: P([1040, 800], [1184, 720], [1328, 640], [1472, 560], [1616, 480], [1760, 400]) }, stepThread: [0, 1, 1] },
+  title:   { ch: 'Opening', theme: 'night', th: { p: P([-20, 840], [460, 780], [960, 860], [1440, 780], [1700, 820], [1940, 810]) } },
+  case:    { ch: 'Context', theme: 'night', th: { p: P([-20, 900], [300, 892], [600, 884], [860, 860], [960, 760], [1000, 690]) }, win: { x: 1000, y: 230, w: 800, h: 456 } },
+  company: { ch: 'Context', theme: 'night', steps: 1, th: { p: P([120, 620], [300, 620], [480, 620], [660, 620], [840, 620], [1000, 620]) }, win: { x: 1180, y: 200, w: 620, h: 354 } },
+  market:  { ch: 'Context', theme: 'night', steps: 2, th: { p: P([120, 450], [300, 450], [480, 450], [660, 450], [840, 450], [960, 450]) } },
+  fin:     { ch: 'Context', theme: 'night', steps: 1, th: { p: P([120, 760], [300, 760], [480, 760], [660, 760], [840, 760], [960, 760]), head: false }, stepThread: [0, 1] },
+  japan:   { ch: 'Japan demand', theme: 'night', steps: 2, th: { p: P([120, 781], [344, 781], [568, 781], [792, 781], [1016, 781], [1240, 781]) } },
+  tariff:  { ch: 'Business model', theme: 'night', steps: 2, th: { p: P([1040, 800], [1184, 720], [1328, 640], [1472, 560], [1616, 480], [1760, 400]) }, stepThread: [0, 1, 1] },
   memOpen: { ch: 'Cost of memory', theme: 'night', th: { p: P([-20, 860], [400, 840], [800, 870], [1200, 830], [1600, 850], [1940, 840]) } },
   ai:      { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 640], [300, 640], [480, 640], [660, 640], [840, 640], [1000, 640]) } },
   dram:    { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 552], [240, 552], [360, 552], [480, 552], [600, 552], [700, 552]) } },
   usd162:  { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 552], [250, 552], [380, 552], [510, 552], [640, 552], [760, 552]) } },
   oneIn5:  { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 552], [250, 552], [380, 552], [510, 552], [640, 552], [760, 552]) } },
-  absorb:  { ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 470], [240, 470], [360, 470], [480, 470], [600, 470], [660, 470]) } },
-  passOn:  { ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 550], [330, 550], [470, 548], [560, 530], [760, 528], [1010, 528]) } },
-  diagram: { ch: 'Cost of memory', theme: 'paper', steps: 3, th: { p: P([120, 250], [240, 250], [360, 250], [480, 250], [600, 250], [720, 250]), e: 0, head: false } },
-  passThrough: { ch: 'Cost of memory', theme: 'paper', steps: 1, th: { p: P([120, 652], [220, 652], [320, 652], [420, 652], [520, 652], [600, 652]) } },
-  platform:{ ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 470], [240, 470], [360, 470], [480, 470], [600, 470], [700, 470]) } },
-  sameShock:{ ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 860], [450, 860], [800, 860], [1150, 860], [1500, 860], [1800, 860]), head: false } },
-  build:   { ch: 'Cost of memory', theme: 'paper', steps: 1, th: { p: P([120, 440], [300, 440], [480, 440], [660, 440], [840, 440], [960, 440]) } },
-  minus41: { ch: 'Cost of memory', theme: 'paper', th: { p: P([120, 552], [240, 552], [360, 552], [480, 552], [600, 552], [700, 552]) } },
-  call:    { ch: 'Cost of memory', theme: 'paper', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
-  strategy1:{ ch: 'Strategy', theme: 'paper', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
-  strategy2:{ ch: 'Strategy', theme: 'paper', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
-  strategy3:{ ch: 'Strategy', theme: 'paper', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
-  close:   { ch: 'Close', theme: 'red', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
+  absorb:  { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 470], [240, 470], [360, 470], [480, 470], [600, 470], [660, 470]) } },
+  passOn:  { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 550], [330, 550], [470, 548], [560, 530], [760, 528], [1010, 528]) } },
+  diagram: { ch: 'Cost of memory', theme: 'night', steps: 3, th: { p: P([120, 250], [240, 250], [360, 250], [480, 250], [600, 250], [720, 250]), e: 0, head: false } },
+  passThrough: { ch: 'Cost of memory', theme: 'night', steps: 1, th: { p: P([120, 652], [220, 652], [320, 652], [420, 652], [520, 652], [600, 652]) } },
+  platform:{ ch: 'Cost of memory', theme: 'night', th: { p: P([120, 470], [240, 470], [360, 470], [480, 470], [600, 470], [700, 470]) } },
+  sameShock:{ ch: 'Cost of memory', theme: 'night', th: { p: P([120, 860], [450, 860], [800, 860], [1150, 860], [1500, 860], [1800, 860]), head: false } },
+  build:   { ch: 'Cost of memory', theme: 'night', steps: 1, th: { p: P([120, 440], [300, 440], [480, 440], [660, 440], [840, 440], [960, 440]) } },
+  minus41: { ch: 'Cost of memory', theme: 'night', th: { p: P([120, 552], [240, 552], [360, 552], [480, 552], [600, 552], [700, 552]) } },
+  call:    { ch: 'Cost of memory', theme: 'night', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
+  elastic: { ch: 'Elasticity', theme: 'night', steps: 2, th: { p: P([240, 500], [368, 548], [496, 596], [624, 644], [752, 692], [880, 740]), head: false } },
+  evidence:{ ch: 'Elasticity', theme: 'night', steps: 3, th: { p: P([120, 640], [450, 640], [800, 640], [1150, 640], [1500, 640], [1800, 640]), head: false }, stepThread: [.3, .64, 1, 1] },
+  strategy1:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
+  strategy2:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
+  strategy3:{ ch: 'Strategy', theme: 'night', th: { p: P([120, 240], [240, 240], [360, 240], [480, 240], [600, 240], [720, 240]), e: 0, head: false } },
+  close:   { ch: 'Close', theme: 'night', endDot: true, th: { p: P([1940, 300], [1820, 330], [1680, 380], [1600, 420], [1560, 450], [1540, 470]) } },
 };
 const NOTES = {
   case: "Hi everyone. Today, our group will talk about Nintendo's decision to raise Switch 2 prices in 2026. First, let me give you some background on Nintendo.",
@@ -640,6 +683,8 @@ const NOTES = {
   sameShock: "Sony and Microsoft faced the same shock but raised more: the PS5 is up thirty per cent on launch, Series X sixty.",
   build: "They are harvesting mature bases; Nintendo, in year two, is still building one.",
   minus41: "Sales fell forty-one per cent last quarter, but that compares with launch-year demand, so it isn't clean evidence of the price effect.\n\nIf you run long, cut this sentence.",
+  elastic: "Pranav showed why the price had to rise. Daniel warned it could keep buyers out. Was he right? Yes. Here the price goes from 449 to 499 dollars. On a fairly flat demand curve, buyers cut back by more than the price rose: the revenue lost from fewer buyers is bigger than the revenue gained. That is elastic demand. Why? 500 dollars is a big spend for families, rivals now have GTA 6, and the console is only in year two, when research finds buyers are most price-sensitive. Even Nintendo’s president called the rise a barrier to buying.",
+  evidence: "The numbers back this up. In Japan, the first full quarter at the new price, sales fell 65%. Worldwide, console sales fell 41%. Comparing Japan with the Americas, which kept the old price until 1 September, Japan fell about 31 points more. Divide by the 20% rise and elasticity is about 1.5: elastic, close to research on young consoles. So was the rise wrong? No. Costs rose, so the profit-maximising price rose too. What elastic demand changes is how much you can pass on. Nintendo said it passed on only a portion of its costs, and it has now ruled out a second rise. That is exactly the right response to elastic demand. Rivals raised prices too, PS5 by about 18%, so Switch 2 stayed relatively good value. Christian will now explain why we agree.",
   call: "Our view: the right call. The next lever should be software and bundles, not a second hardware rise.",
 };
 const S = slidesEl.map(el => { const c = { ...CFG[el.dataset.id] }; c.id = el.dataset.id; c.el = el; c.steps = c.steps || 0; c.title = el.getAttribute('aria-label'); return c; });

@@ -1,6 +1,6 @@
 # Raising the price of Switch 2 — group presentation
 
-An interactive, keyboard-driven presentation for Managerial Economics on Nintendo's 2026 decision to raise Switch 2 prices. Sections: context (Wendy), Japan demand (J), two-part tariff (Daniel), the cost of memory (Pranav), strategy (Christian).
+An interactive, keyboard-driven presentation for Managerial Economics on Nintendo's 2026 decision to raise Switch 2 prices. Sections: context (Wendy), Japan demand (J), two-part tariff (Daniel), the cost of memory (Pranav), price elasticity (Sanyogita), strategy (Christian).
 
 **Live deck:** enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root) and open `https://<user>.github.io/<repo>/`.
 
