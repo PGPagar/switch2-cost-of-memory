@@ -1,0 +1,2496 @@
+{
+  "project": "One verb, a whole world — Nintendo-inspired presentation",
+  "generated": "2026-11-26",
+  "verification": "Every URL was opened and measured in a browser on 2026-11-26. 'dimensions_verified': false means the file follows an official URL pattern verified on sibling files; scripts/fetch_assets.py re-measures on download.",
+  "licence_notice": "All assets are copyright of their owners (Nintendo; The Pokémon Company / Nintendo / Creatures Inc. / GAME FREAK inc.). They are public promotional web assets, not a press kit, and carry no reuse licence. Use for private/educational presentation with credits; do not publish or commercialise without permission. Higher-resolution art: Nintendo UK press (accredited media) and press.pokemon.com (registration).",
+  "source_pages": {
+    "odyssey": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+    "botw": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+    "za": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+    "za-site-city": "https://legends.pokemon.com/en-gb/story-world/lumiose-city",
+    "za-site-chars": "https://legends.pokemon.com/en-gb/story-world/characters"
+  },
+  "assets": [
+    {
+      "id": "smo-mario-cappy",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Mario mid-throw with Cappy, transparent cut-out",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/overview_mario_cappy.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 919,
+      "height": 800,
+      "dimensions_verified": true,
+      "recommended_use": "Chapter I opener; Thread becomes Cappy's throw arc",
+      "slides": [
+        4
+      ],
+      "path": "assets/_originals/odyssey/characters/odyssey-cutout-mario-throwing-cappy.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Mario throwing his cap, Cappy",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-meetcappy-keyvis",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Mario and Cappy key visual, cut-out",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/meetcappy_keyvis.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 817,
+      "height": 846,
+      "dimensions_verified": true,
+      "recommended_use": "Backup for slide 4",
+      "slides": [],
+      "path": "assets/_originals/odyssey/characters/odyssey-cutout-mario-cappy-keyvisual.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Mario and Cappy key visual, cut-out",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-mario-standing",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Mario full-body render, cut-out",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/meetcappy_super_mario.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 651,
+      "height": 725,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 optional left anchor",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/characters/odyssey-cutout-mario-standing.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Mario full-body render, cut-out",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-cappy-badge",
+      "game": "odyssey",
+      "role": "decorative",
+      "description": "Cappy round badge illustration",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/meetcappy_badge_cappy.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 430,
+      "height": 431,
+      "dimensions_verified": true,
+      "recommended_use": "Optional Thread head substitute on slide 4 (max 64px)",
+      "slides": [
+        4
+      ],
+      "path": "assets/_originals/odyssey/characters/odyssey-badge-cappy.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Cappy round badge illustration",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-goomba",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Goomba (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_goomba.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 362,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-goomba.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Goomba (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-goomba",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the goomba capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_goomba.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-goomba.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the goomba capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-bullet-bill",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Bullet Bill (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_bullet_bill.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 352,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-bullet-bill.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Bullet Bill (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-bullet-bill",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the bullet bill capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_bullet_bill.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-bullet-bill.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the bullet bill capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-sherm",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Sherm (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_sherm.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 340,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-sherm.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Sherm (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-sherm",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the sherm capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_sherm.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-sherm.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the sherm capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-hammer-bro",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Hammer Bro (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_hammer_bro.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 374,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-hammer-bro.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Hammer Bro (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-hammer-bro",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the hammer bro capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_hammer_bro.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-hammer-bro.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the hammer bro capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-moe-eye",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Moe Eye (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_moe_eye.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 397,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-moe-eye.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Moe Eye (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-moe-eye",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the moe eye capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_moe_eye.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-moe-eye.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the moe eye capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-chain-chomp",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Chain Chomp (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_chain_chomp.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 359,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-chain-chomp.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Chain Chomp (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-chain-chomp",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the chain chomp capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_chain_chomp.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-chain-chomp.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the chain chomp capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-uproot",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Uproot (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_uproot.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 374,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-uproot.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Uproot (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-uproot",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the uproot capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_uproot.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-uproot.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the uproot capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-t-rex",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: T Rex (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_t_rex.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 736,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-t-rex.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: T Rex (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-t-rex",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the t rex capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_t_rex.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-t-rex.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the t rex capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-lava-bubble",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Lava Bubble (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_lava_bubble.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 399,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-lava-bubble.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Lava Bubble (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-lava-bubble",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the lava bubble capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_lava_bubble.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-lava-bubble.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the lava bubble capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-cheep-cheep",
+      "game": "odyssey",
+      "role": "cutout",
+      "description": "Captured form: Cheep Cheep (cut-out)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/capture_character_cheep_cheep.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 739,
+      "height": 414,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 specimen strip",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-cheep-cheep.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Captured form: Cheep Cheep (cut-out)",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-capture-screen-cheep-cheep",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "In-game screenshot of the cheep cheep capture",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/screen_capture_cheep_cheep.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 740,
+      "height": 416,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 5 Window step-through",
+      "slides": [
+        5
+      ],
+      "path": "assets/_originals/odyssey/captures/odyssey-capture-screen-cheep-cheep.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "In-game screenshot of the cheep cheep capture",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-cap",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Cap Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/cap_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-cap.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Cap Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-cascade",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Cascade Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/cascade_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-cascade.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Cascade Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-sand",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Sand Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/sand_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-sand.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Sand Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-wooded",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Wooded Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/wooded_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-wooded.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Wooded Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-metro",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Metro Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/metro_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-metro.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Metro Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-snow",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Snow Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/snow_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-snow.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Snow Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-seaside",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Seaside Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/seaside_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-seaside.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Seaside Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-kingdom-luncheon",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Luncheon Kingdom postcard image",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/luncheon_header.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 705,
+      "height": 485,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 6 'toybox' postcard strip (never full bleed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/kingdoms/odyssey-kingdom-luncheon.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Luncheon Kingdom postcard image",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-ss-01",
+      "game": "odyssey",
+      "role": "window",
+      "description": "New Donk City street scene with taxis",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_01.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": true,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [
+        6,
+        13
+      ],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-01.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "New Donk City street scene with taxis",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "smo-ss-02",
+      "game": "odyssey",
+      "role": "window",
+      "description": "The Odyssey airship over a sunlit landscape",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_02.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [
+        3,
+        4,
+        13
+      ],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-02.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "The Odyssey airship over a sunlit landscape",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-03",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 03 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_03.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-03.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 03 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-04",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 04 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_04.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-04.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 04 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-05",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 05 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_05.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-05.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 05 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-06",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 06 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_06.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-06.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 06 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-07",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 07 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_07.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-07.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 07 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-08",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Aerial view of New Donk City",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_08.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-08.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Aerial view of New Donk City",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-09",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 09 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_09.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-09.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 09 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-10",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Luncheon Kingdom, candy-coloured food landscape",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_10.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [
+        6
+      ],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-10.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Luncheon Kingdom, candy-coloured food landscape",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-11",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 11 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_11.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-11.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 11 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-12",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 12 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_12.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-12.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 12 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-13",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 13 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_13.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-13.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 13 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-14",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Gallery screenshot 14",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_14.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": true,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-14.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Gallery screenshot 14",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-ss-15",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 15 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_15.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-15.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 15 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-16",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 16 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_16.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-16.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 16 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-17",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 17 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_17.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-17.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 17 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-18",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 18 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_18.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-18.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 18 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-19",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 19 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_19.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-19.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 19 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-20",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 20 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_20.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-20.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 20 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-21",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 21 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_21.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-21.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 21 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-22",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 22 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_22.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-22.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 22 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-23",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 23 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_23.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-23.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 23 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-24",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 24 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_24.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-24.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 24 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-25",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 25 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_25.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-25.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 25 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-ss-26",
+      "game": "odyssey",
+      "role": "window",
+      "description": "Official gallery screenshot 26 (curate on reference board)",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_supermarioodyssey/NSwitch_SuperMarioOdyssey_26.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 1280,
+      "height": 720,
+      "dimensions_verified": false,
+      "recommended_use": "Window image (max 1440px displayed)",
+      "slides": [],
+      "path": "assets/_originals/odyssey/screenshots/odyssey-screenshot-26.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official gallery screenshot 26 (curate on reference board)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 14 = 1280x720); fetch script re-checks."
+    },
+    {
+      "id": "smo-share-2x1",
+      "game": "odyssey",
+      "role": "reference",
+      "description": "Wide key art banner (includes game logo)",
+      "url": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_SuperMarioOdyssey.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 2000,
+      "height": 1000,
+      "dimensions_verified": true,
+      "recommended_use": "Reference only — contains logo",
+      "slides": [],
+      "path": "assets/_originals/odyssey/key-art/odyssey-keyart-wide-with-logo.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Wide key art banner (includes game logo)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "smo-team-up-city",
+      "game": "odyssey",
+      "role": "supporting",
+      "description": "Mario in the city (overview art)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_supermarioodyssey_1/overview_team_up_city.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html",
+      "width": 900,
+      "height": 506,
+      "dimensions_verified": true,
+      "recommended_use": "Spare",
+      "slides": [],
+      "path": "assets/_originals/odyssey/key-art/odyssey-overview-city.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Mario in the city (overview art)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-wp-01",
+      "game": "botw",
+      "role": "hero",
+      "description": "Link on a cliff overlooking Hyrule at sunrise; game logo present",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_01.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [
+        3,
+        7
+      ],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-01.jpg",
+      "focal": {
+        "x": 40,
+        "y": 55
+      },
+      "alt": "Link on a cliff overlooking Hyrule at sunrise; game logo present",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Crop to exclude the logo (check its position on the original before setting the crop box)."
+    },
+    {
+      "id": "botw-wp-02",
+      "game": "botw",
+      "role": "hero",
+      "description": "Dark battle scene; game logo present",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_02.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-02.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Dark battle scene; game logo present",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Reference / spare"
+    },
+    {
+      "id": "botw-wp-03",
+      "game": "botw",
+      "role": "hero",
+      "description": "Zelda portrait; game logo present",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_03.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-03.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Zelda portrait; game logo present",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Reference / spare"
+    },
+    {
+      "id": "botw-wp-04",
+      "game": "botw",
+      "role": "hero",
+      "description": "The Champions group; game logo present",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_04.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-04.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "The Champions group; game logo present",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Reference / spare"
+    },
+    {
+      "id": "botw-wp-05",
+      "game": "botw",
+      "role": "hero",
+      "description": "Zelda and Link on white; game logo present",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_05.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-05.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Zelda and Link on white; game logo present",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Reference / spare"
+    },
+    {
+      "id": "botw-wp-06",
+      "game": "botw",
+      "role": "hero",
+      "description": "Link with his horse at dusk; game logo at left",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_06.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2560,
+      "height": 1440,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / full bleed after logo crop",
+      "slides": [
+        13
+      ],
+      "path": "assets/_originals/botw/wallpapers/botw-wallpaper-06.jpg",
+      "focal": {
+        "x": 70,
+        "y": 50
+      },
+      "alt": "Link with his horse at dusk; game logo at left",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Crop to the right half to exclude the logo."
+    },
+    {
+      "id": "botw-ss-01",
+      "game": "botw",
+      "role": "hero",
+      "description": "Zelda close-up in a forest",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_01.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-01.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Zelda close-up in a forest",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-ss-02",
+      "game": "botw",
+      "role": "hero",
+      "description": "Ruins / ancient machine scene",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_02.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-02.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Ruins / ancient machine scene",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-03",
+      "game": "botw",
+      "role": "hero",
+      "description": "Character close-up",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_03.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-03.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Character close-up",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-04",
+      "game": "botw",
+      "role": "hero",
+      "description": "Character close-up",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_04.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-04.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Character close-up",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-05",
+      "game": "botw",
+      "role": "hero",
+      "description": "Link and Zelda in a forest",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_05.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-05.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Link and Zelda in a forest",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-ss-06",
+      "game": "botw",
+      "role": "hero",
+      "description": "Autumn landscape",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_06.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-06.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Autumn landscape",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-07",
+      "game": "botw",
+      "role": "hero",
+      "description": "Link on horseback through tall grass",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_07.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-07.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Link on horseback through tall grass",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-08",
+      "game": "botw",
+      "role": "hero",
+      "description": "Fiery combat scene",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_08.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": false,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-08.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Fiery combat scene",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": "Dimensions follow the verified gallery pattern (01, 05, 10 = 1920x1080)."
+    },
+    {
+      "id": "botw-ss-09",
+      "game": "botw",
+      "role": "hero",
+      "description": "Lake and cliffs under a bright sky, no characters",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_09.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        8
+      ],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-09.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Lake and cliffs under a bright sky, no characters",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "botw-ss-10",
+      "game": "botw",
+      "role": "hero",
+      "description": "Elevated view over a village and valley",
+      "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_6/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_10.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/botw/screenshots/botw-screenshot-10.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Elevated view over a village and valley",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-01",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Weapons and creature studies",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_01.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-01.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Weapons and creature studies",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-02",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Pack horses",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_02.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-02.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Pack horses",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-03",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Link outfit studies",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_03.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-03.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Link outfit studies",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-04",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Guardian design",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_04.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-04.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Guardian design",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-05",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Hylian costume sheet",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_05.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-05.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Hylian costume sheet",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-06",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Deer studies",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_06.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-06.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Deer studies",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-07",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Creature / structure study",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_07.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-07.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Creature / structure study",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-concept-08",
+      "game": "botw",
+      "role": "supporting",
+      "description": "Official concept art: Shrine design",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_Extras_ConceptArt_img_08.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 869,
+      "height": 512,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 9 sketchbook layer (40% opacity behind the diagram)",
+      "slides": [
+        9
+      ],
+      "path": "assets/_originals/botw/concept-art/botw-concept-art-08.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official concept art: Shrine design",
+      "credit": "© Nintendo",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "botw-share-2x1",
+      "game": "botw",
+      "role": "reference",
+      "description": "Wide key art (includes logo)",
+      "url": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_TheLegendOfZeldaBreathOfTheWild.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 2000,
+      "height": 1000,
+      "dimensions_verified": true,
+      "recommended_use": "Reference only",
+      "slides": [],
+      "path": "assets/_originals/botw/key-art/botw-keyart-wide-with-logo.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Wide key art (includes logo)",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "botw-pattern-white",
+      "game": "botw",
+      "role": "reference",
+      "description": "Pattern tile from the official page",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_bg_pattern_white.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html",
+      "width": 590,
+      "height": 590,
+      "dimensions_verified": true,
+      "recommended_use": "Reference only — do not reuse as texture",
+      "slides": [],
+      "path": "assets/_originals/botw/key-art/botw-page-pattern-white.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Pattern tile from the official page",
+      "credit": "© Nintendo",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-ss-01",
+      "game": "za",
+      "role": "hero",
+      "description": "Prism Tower at sunset above green hills",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_01.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        10
+      ],
+      "path": "assets/_originals/za/screenshots/za-screenshot-01.jpg",
+      "focal": {
+        "x": 62,
+        "y": 40
+      },
+      "alt": "Prism Tower at sunset above green hills",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-ss-02",
+      "game": "za",
+      "role": "hero",
+      "description": "Trainer running through a city park",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_02.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/za/screenshots/za-screenshot-02.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Trainer running through a city park",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-ss-03",
+      "game": "za",
+      "role": "hero",
+      "description": "Rooftop traversal scene",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_03.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [],
+      "path": "assets/_originals/za/screenshots/za-screenshot-03.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Rooftop traversal scene",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-ss-04",
+      "game": "za",
+      "role": "hero",
+      "description": "Trainer in a Mega Evolution pose, light burst",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_04.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/screenshots/za-screenshot-04.jpg",
+      "focal": {
+        "x": 50,
+        "y": 40
+      },
+      "alt": "Trainer in a Mega Evolution pose, light burst",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-ss-05",
+      "game": "za",
+      "role": "hero",
+      "description": "Glowing Mega Evolved Pokémon",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/nswitch2_pokemonlegendszanintendoswitch2edition/NSwitch2_PokemonLegendsZANintendoSwitch2Edition_05.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Hero / Window image",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/screenshots/za-screenshot-05.jpg",
+      "focal": {
+        "x": 50,
+        "y": 45
+      },
+      "alt": "Glowing Mega Evolved Pokémon",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-kv",
+      "game": "za",
+      "role": "hero",
+      "description": "Key visual: trainers and partner Pokémon at night in Lumiose City",
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonlegendszanintendoswitch2edition/16x9_HP_NSwitch2_PokemonLegendsZANS2Ed_KV_GB_en.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1080,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 3 glimpse; slide 13 triptych",
+      "slides": [
+        3,
+        13
+      ],
+      "path": "assets/_originals/za/key-art/za-keyvisual-night.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Key visual: trainers and partner Pokémon at night in Lumiose City",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": "Check corners for logo/branding before use; crop if present."
+    },
+    {
+      "id": "za-ill-day",
+      "game": "za",
+      "role": "window",
+      "description": "Official illustration: Lumiose street by day with trainers and Pokémon",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Illustration_Day.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1350,
+      "height": 777,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 day state",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/illustrations/za-illustration-day.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official illustration: Lumiose street by day with trainers and Pokémon",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-ill-night",
+      "game": "za",
+      "role": "window",
+      "description": "Official illustration: the same street at night",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Illustration_Night.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1350,
+      "height": 777,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 night state (wipe)",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/illustrations/za-illustration-night.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Official illustration: the same street at night",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-city-panorama",
+      "game": "za",
+      "role": "hero",
+      "description": "City panorama with Prism Tower",
+      "url": "https://legends.pokemon.com/images/pages/story-world/characters/bg-your-character-xxl-2x.jpg",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/characters",
+      "width": 2881,
+      "height": 1460,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 15 faded backdrop; spare full bleed",
+      "slides": [
+        15
+      ],
+      "path": "assets/_originals/za/city/za-city-panorama-prism-tower.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "City panorama with Prism Tower",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-map",
+      "game": "za",
+      "role": "hero",
+      "description": "Illustrated map of Lumiose City",
+      "url": "https://legends.pokemon.com/images/pages/story-map/lumiose-map-2x.jpg",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/lumiose-city",
+      "width": 2336,
+      "height": 1642,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 step 2: Thread traces a route",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/city/za-lumiose-illustrated-map.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Illustrated map of Lumiose City",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-story-header",
+      "game": "za",
+      "role": "hero",
+      "description": "Wide city header image",
+      "url": "https://legends.pokemon.com/images/pages/story-map/map-story-header-xxl-2x.jpg",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/lumiose-city",
+      "width": 2884,
+      "height": 1294,
+      "dimensions_verified": true,
+      "recommended_use": "Spare full bleed",
+      "slides": [],
+      "path": "assets/_originals/za/city/za-city-header-wide.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Wide city header image",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-story-1",
+      "game": "za",
+      "role": "hero",
+      "description": "Large city scene",
+      "url": "https://legends.pokemon.com/images/pages/story-map/map-story-img-1-2x.jpg",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/lumiose-city",
+      "width": 2880,
+      "height": 1672,
+      "dimensions_verified": true,
+      "recommended_use": "Spare full bleed",
+      "slides": [],
+      "path": "assets/_originals/za/city/za-city-scene-1.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Large city scene",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-story-4",
+      "game": "za",
+      "role": "hero",
+      "description": "Large city scene",
+      "url": "https://legends.pokemon.com/images/pages/story-map/map-story-img-4-2x.jpg",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/lumiose-city",
+      "width": 2880,
+      "height": 1672,
+      "dimensions_verified": true,
+      "recommended_use": "Spare full bleed",
+      "slides": [],
+      "path": "assets/_originals/za/city/za-city-scene-4.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Large city scene",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-trainers",
+      "game": "za",
+      "role": "cutout",
+      "description": "Player characters, cut-out",
+      "url": "https://legends.pokemon.com/images/pages/story-world/characters/character-your-character-xxl-2x.png",
+      "source_page": "https://legends.pokemon.com/en-gb/story-world/characters",
+      "width": 1370,
+      "height": 1356,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 12 character break",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/characters/za-cutout-player-characters.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "The two player characters of Pokémon Legends: Z-A",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-starter-chikorita",
+      "game": "za",
+      "role": "cutout",
+      "description": "Chikorita cut-out (starter Pokémon)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Starter_Chikorita.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 440,
+      "height": 411,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 street baseline",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-chikorita.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Chikorita cut-out (starter Pokémon)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-starter-tepig",
+      "game": "za",
+      "role": "cutout",
+      "description": "Tepig cut-out (starter Pokémon)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Starter_Tepig.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 440,
+      "height": 411,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 street baseline",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-tepig.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Tepig cut-out (starter Pokémon)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-starter-totodile",
+      "game": "za",
+      "role": "cutout",
+      "description": "Totodile cut-out (starter Pokémon)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Starter_Totodile.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 440,
+      "height": 411,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 11 street baseline",
+      "slides": [
+        11
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-totodile.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Totodile cut-out (starter Pokémon)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-mega-magikarp",
+      "game": "za",
+      "role": "cutout",
+      "description": "Magikarp cut-out (evolution sequence)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Mega_Anim_Magikarp.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 297,
+      "height": 298,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 12 transformation sequence",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-magikarp.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Magikarp cut-out (evolution sequence)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-mega-gyarados",
+      "game": "za",
+      "role": "cutout",
+      "description": "Gyarados cut-out (evolution sequence)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Mega_Anim_Gyarados.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 450,
+      "height": 451,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 12 transformation sequence",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-gyarados.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Gyarados cut-out (evolution sequence)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-mega-mega-gyarados",
+      "game": "za",
+      "role": "cutout",
+      "description": "Mega Gyarados cut-out (evolution sequence)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Mega_Anim_Mega_Gyarados.png",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 525,
+      "height": 525,
+      "dimensions_verified": true,
+      "recommended_use": "Slide 12 transformation sequence",
+      "slides": [
+        12
+      ],
+      "path": "assets/_originals/za/pokemon/za-cutout-mega-gyarados.png",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Mega Gyarados cut-out (evolution sequence)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": true,
+      "notes": ""
+    },
+    {
+      "id": "za-characters-bg",
+      "game": "za",
+      "role": "window",
+      "description": "Café street background",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_Characters_bg.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1500,
+      "height": 844,
+      "dimensions_verified": true,
+      "recommended_use": "Spare",
+      "slides": [],
+      "path": "assets/_originals/za/city/za-cafe-street.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Café street background",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    },
+    {
+      "id": "za-mega-dimension-bg",
+      "game": "za",
+      "role": "reference",
+      "description": "Swirling portal (Mega Dimension DLC)",
+      "url": "https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_21/pokemonlegendszanintendoswitch2edition_1/CI_NSwitch_Pokemon_Legends_ZA_NS2_MD_Background.jpg",
+      "source_page": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Pokemon-Legends-Z-A-Nintendo-Switch-2-Edition-2827849.html",
+      "width": 1920,
+      "height": 1359,
+      "dimensions_verified": true,
+      "recommended_use": "Reference only — too dramatic for restraint rules",
+      "slides": [],
+      "path": "assets/_originals/za/key-art/za-mega-dimension-portal.jpg",
+      "focal": {
+        "x": 50,
+        "y": 50
+      },
+      "alt": "Swirling portal (Mega Dimension DLC)",
+      "credit": "© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.",
+      "ship_in_deck": false,
+      "notes": ""
+    }
+  ]
+}

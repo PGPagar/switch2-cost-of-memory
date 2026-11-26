@@ -1,0 +1,138 @@
+/* =========================================================================
+   tokens.css — "One verb, a whole world"
+   Source of truth: design.md §4–6, §11. Units are design pixels at 1920×1080,
+   scaled by --u so the stage keeps its composition at any viewport size.
+   ========================================================================= */
+
+@import "@fontsource/fira-sans/400.css";
+@import "@fontsource/fira-sans/600.css";
+@import "@fontsource/fira-sans/800.css";
+@import "@fontsource/fira-sans/900.css";
+@import "@fontsource/fira-mono/500.css";
+
+:root {
+  /* ---- scale unit ----
+     The stage is a fixed 1920×1080 box scaled to the viewport with transform: scale()
+     (design.md §6.1), so one design pixel = 1px here. Kept as a token so a future
+     non-transform layout can swap it for calc(min(100vw/1920, 100vh/1080)). */
+  --u: 1px;
+
+  /* ---- colour: core ---- */
+  --red-brand:   #E60012;   /* Nintendo UK header red — Thread, fields, progress */
+  --red-action:  #FA3931;   /* Nintendo UK button/beam red — Beam, focus, glow (large/graphic only) */
+  --red-deep:    #BF0010;
+  --ink:         #111315;
+  --ink-2:       #494C4F;
+  --ink-3:       #676A6D;
+  --line:        #E5E7EB;
+  --line-strong: #D4D7D9;
+  --paper:       #F5F6F7;
+  --white:       #FFFFFF;
+  --night:       #12152A;
+
+  /* ---- colour: chapters ---- */
+  --cap-sky:        #3D9BE9;
+  --cap-moon:       #F6C343;
+  --wild-teal:      #2E9AA8;
+  --wild-grass:     #6E8B3D;
+  --wild-parchment: #EFE9DC;
+  --wild-ink:       #1E2A2C;
+  --prism-violet:   #5B4BDB;
+  --prism-lamp:     #FFB547;
+  --prism-night:    #12152A;
+  --prism-day:      #EAF2FB;
+
+  /* ---- the only gradient (slide 12 Mega ring) + functional scrim ---- */
+  --grad-mega: conic-gradient(from 210deg at 50% 50%, #5B4BDB 0deg, #D946EF 90deg, #22D3EE 200deg, #F6C343 290deg, #5B4BDB 360deg);
+  --scrim-left:   linear-gradient(90deg, rgba(18,21,42,.72) 0%, rgba(18,21,42,0) 45%);
+  --scrim-bottom: linear-gradient(0deg,  rgba(18,21,42,.72) 0%, rgba(18,21,42,0) 45%);
+
+  /* ---- semantic (overridden per chapter) ---- */
+  --stage:  var(--paper);
+  --text:   var(--ink);
+  --text-2: var(--ink-2);
+  --text-3: var(--ink-3);
+  --accent: var(--red-action);
+  --thread: var(--red-brand);
+
+  /* ---- type ---- */
+  --font-sans: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Fira Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --fs-display: calc(168 * var(--u)); --lh-display: .92; --ls-display: -.035em;
+  --fs-h1:      calc(104 * var(--u)); --lh-h1: 1.00;     --ls-h1: -.025em;
+  --fs-h2:      calc(68  * var(--u)); --lh-h2: 1.06;     --ls-h2: -.02em;
+  --fs-h3:      calc(44  * var(--u)); --lh-h3: 1.15;     --ls-h3: -.01em;
+  --fs-body-l:  calc(34  * var(--u)); --lh-body-l: 1.38;
+  --fs-body:    calc(28  * var(--u)); --lh-body: 1.45;
+  --fs-label:   calc(20  * var(--u)); --lh-label: 1.2;   --ls-label: .06em;
+  --fs-caption: calc(18  * var(--u)); --lh-caption: 1.35;
+  --fs-data-xl: calc(220 * var(--u)); --lh-data-xl: .9;  --ls-data-xl: -.04em;
+
+  /* ---- spacing (8px base) ---- */
+  --s-1: calc(4*var(--u));  --s-2: calc(8*var(--u));   --s-3: calc(12*var(--u));
+  --s-4: calc(16*var(--u)); --s-5: calc(24*var(--u));  --s-6: calc(32*var(--u));
+  --s-7: calc(48*var(--u)); --s-8: calc(64*var(--u));  --s-9: calc(96*var(--u));
+  --s-10: calc(128*var(--u)); --s-11: calc(192*var(--u));
+
+  /* ---- layout ---- */
+  --safe-x: calc(120 * var(--u));
+  --safe-y: calc(96 * var(--u));
+  --gutter: calc(24 * var(--u));
+  --col:    calc(118 * var(--u));
+
+  /* ---- shape ---- */
+  --r-xs: calc(4*var(--u)); --r-sm: calc(8*var(--u)); --r-pill: calc(20*var(--u));
+  --r-window: calc(32*var(--u)); --r-full: 9999px;
+  --shadow-1: 0 calc(1*var(--u)) calc(10*var(--u)) rgba(0,0,0,.16);
+  --shadow-2: 0 calc(4*var(--u)) calc(20*var(--u)) rgba(10,10,10,.25);
+  --beam-w: calc(6*var(--u)); --beam-h: calc(40*var(--u)); --beam-r: calc(3*var(--u));
+  --thread-w: 6;            /* SVG user units in the 1920×1080 viewBox */
+  --thread-head-r: 7;
+
+  /* ---- motion ---- */
+  --ease-standard: cubic-bezier(.165,.84,.44,1);  /* Nintendo UK easeOutQuart */
+  --ease-emphasis: cubic-bezier(.2,0,0,1);
+  --ease-exit:     cubic-bezier(.4,0,1,1);
+  --ease-inout:    cubic-bezier(.65,0,.35,1);
+  --d-instant: 120ms; --d-quick: 200ms; --d-base: 320ms; --d-slow: 560ms; --d-scene: 900ms;
+  --stagger-text: 60ms; --stagger-strip: 80ms;
+}
+
+/* ---- chapter themes ---- */
+[data-chapter="open"]  { --stage: var(--red-brand); --text: var(--white); --thread: var(--white); }
+[data-chapter="cap"]   { --stage: var(--paper); --accent: var(--red-action); }
+[data-chapter="wild"]  { --stage: var(--wild-parchment); --text: var(--wild-ink); --accent: var(--wild-teal); }
+[data-chapter="prism"] { --stage: var(--prism-day); --accent: var(--prism-violet); }
+[data-chapter="prism"][data-phase="night"] {
+  --stage: var(--night); --text: var(--white); --text-2: #C9CCE0; --text-3: #9EA3C0;
+  --thread: var(--red-action); --line: rgba(255,255,255,.18);
+}
+[data-chapter="synth"] { --stage: var(--paper); }
+[data-chapter="close"] { --stage: var(--red-brand); --text: var(--white); --thread: var(--white); }
+
+/* ---- reduced motion: collapse durations; JS reads the same flag ---- */
+@media (prefers-reduced-motion: reduce) {
+  :root { --d-quick: 0ms; --d-base: 200ms; --d-slow: 200ms; --d-scene: 200ms; }
+}
+:root.reduced-motion { --d-quick: 0ms; --d-base: 200ms; --d-slow: 200ms; --d-scene: 200ms; }
+
+/* ---- core text styles ---- */
+.t-display { font: 900 var(--fs-display)/var(--lh-display) var(--font-sans); letter-spacing: var(--ls-display); text-wrap: balance; }
+.t-h1      { font: 800 var(--fs-h1)/var(--lh-h1) var(--font-sans);           letter-spacing: var(--ls-h1); text-wrap: balance; }
+.t-h2      { font: 800 var(--fs-h2)/var(--lh-h2) var(--font-sans);           letter-spacing: var(--ls-h2); text-wrap: balance; }
+.t-h3      { font: 700 var(--fs-h3)/var(--lh-h3) var(--font-sans);           letter-spacing: var(--ls-h3); }
+.t-body-l  { font: 400 var(--fs-body-l)/var(--lh-body-l) var(--font-sans); color: var(--text-2); }
+.t-body    { font: 400 var(--fs-body)/var(--lh-body) var(--font-sans);     color: var(--text-2); }
+.t-label   { font: 500 var(--fs-label)/var(--lh-label) var(--font-mono);   letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--text-3); }
+.t-caption { font: 400 var(--fs-caption)/var(--lh-caption) var(--font-sans); color: var(--text-3); }
+.t-data-xl { font: 900 var(--fs-data-xl)/var(--lh-data-xl) var(--font-sans); letter-spacing: var(--ls-data-xl); font-variant-numeric: tabular-nums; }
+
+/* ---- Label + Beam lockup (design.md §5.4) ---- */
+.beam-label { display: inline-flex; align-items: center; gap: var(--s-4); }
+.beam-label::before {
+  content: ""; width: var(--beam-w); height: var(--beam-h);
+  border-radius: var(--beam-r); background: var(--red-action);   /* the Beam is always red: red frames, chapters colour */
+}
+.beam-label { color: var(--accent); }                              /* the chapter colour's one place on the slide */
+[data-chapter="cap"] .beam-label { color: var(--text-3); }        /* Chapter I: red would double up with the Beam */
